@@ -4,3 +4,6 @@ Khởi tạo giao thức dùng chung, hướng dẫn ChatGPT Project, profile 2.
 
 ## 2026-12-09 — micro-animation / sound design
 Bổ sung phản hồi user-confirmed vào ST-015: action-driven Foley, nhịp hài, tiết chế hiệu ứng và kiểm thử playback. Trạng thái open, chưa chứng nhận chất lượng mix hoặc video cuối.
+
+## 2026-12-09 — dialogue fidelity and camera setup recurrence
+Ghi nhận ST-016, ST-002/017/018 tái phạm: thay đổi thoại chưa đi vào bản xuất và hành động setup/di chuyển quá gấp. Bổ sung tiêu chí chặn xuất khi take chưa thay, staging setup và kiểm tốc độ thực. Trạng thái open; chưa kiểm thử video sửa.
