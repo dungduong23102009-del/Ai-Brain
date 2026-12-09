@@ -13,3 +13,6 @@ ST-016: xác minh timeline/manifest/audio PCM và bản render sửa một đo�
 
 ## 2026-12-09 — recovered episode feedback and V4 sampled audit
 Recovered original user corrections and current request for character-driven humour and lighting. Recorded recurrence ST-001/002/015, ST-004/021, ST-011; added ST-025 prop/layout and ST-026 staging/storytelling. Updated profile and QA. Source video sampled at 31 frames; no continuous playback/listening or repaired render asserted. All new checks open. Public entries anonymized.
+
+## 2026-12-09 — stop-motion continuity and outdoor reference
+User-confirmed recurrence ST-002/015 and ST-021/026: abrupt dance-to-hold and sparse outdoor set. Added pose continuity and layered blue-sky/cloud reference tests. Status open pending rendered verification.
