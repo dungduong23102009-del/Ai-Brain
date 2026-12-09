@@ -7,3 +7,6 @@ Bổ sung phản hồi user-confirmed vào ST-015: action-driven Foley, nhịp h
 
 ## 2026-12-09 — dialogue fidelity and camera setup recurrence
 Ghi nhận ST-016, ST-002/017/018 tái phạm: thay đổi thoại chưa đi vào bản xuất và hành động setup/di chuyển quá gấp. Bổ sung tiêu chí chặn xuất khi take chưa thay, staging setup và kiểm tốc độ thực. Trạng thái open; chưa kiểm thử video sửa.
+
+## 2026-12-09 — technical correction checkpoint
+ST-016: xác minh timeline/manifest/audio PCM và bản render sửa một đoạn. ST-002/017/018: proof setup, return, continuity và build bản ghép. Fixed-unverified cho episode; nghe thực, alignment từ, grip/foot plant và full playback còn mở.
