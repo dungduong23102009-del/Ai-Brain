@@ -27,3 +27,6 @@ Nguồn: skill Motion Explainer v2, case Steel Ships feedback và ngữ cảnh c
 | ST-023 | V4 audit: ASR tiếng Anh cho Việt, checker 24fps | Alignment Việt; native 30fps contact strips; phân biệt checker grid | Xác thực từng cue, ghi giới hạn | P0 |
 | ST-024 | V4 audit: A/B logic thiếu quan sát, board lặp | Minh họa missing sample rõ bằng hành động; giữ identity | Kiểm logic nhân quả và payoff | P0 |
 Mỗi lần tái phạm bổ sung ngày/phiên bản/bằng chứng dưới ID. Trạng thái sửa theo từng episode, không đóng vĩnh viễn quy tắc phòng ngừa. Không lưu thông tin nhóm hoặc thoại riêng vào repo public.
+
+### ST-015 — bổ sung 09/12/2026 (user-confirmed)
+Người dùng muốn micro-animation dí dỏm và sound effect gắn với hành động như phim hoạt hình ngắn; áp dụng tiết chế để không lấn nội dung học thuật. Quy tắc: chọn beat có mục đích, anticipation/reaction/settle, giữ khoảng im lặng cho punchline, Foley đúng vật liệu, chung frame event cho hình và tiếng. Không tự thêm lời thoại, không chèn hiệu ứng vào mọi cử động. Test: so clip trước/sau ở tốc độ thật có tiếng; kiểm onset theo frame, đọc thoại/caption, kiểm peak/LUFS, asset provenance và khoảng lặng. Trạng thái: open; pilot kỹ thuật không đồng nghĩa đã duyệt thẩm mỹ hoặc nghe mix.
