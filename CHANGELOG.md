@@ -10,3 +10,6 @@ Ghi nhận ST-016, ST-002/017/018 tái phạm: thay đổi thoại chưa đi và
 
 ## 2026-12-09 — technical correction checkpoint
 ST-016: xác minh timeline/manifest/audio PCM và bản render sửa một đoạn. ST-002/017/018: proof setup, return, continuity và build bản ghép. Fixed-unverified cho episode; nghe thực, alignment từ, grip/foot plant và full playback còn mở.
+
+## 2026-12-09 — recovered episode feedback and V4 sampled audit
+Recovered original user corrections and current request for character-driven humour and lighting. Recorded recurrence ST-001/002/015, ST-004/021, ST-011; added ST-025 prop/layout and ST-026 staging/storytelling. Updated profile and QA. Source video sampled at 31 frames; no continuous playback/listening or repaired render asserted. All new checks open. Public entries anonymized.
