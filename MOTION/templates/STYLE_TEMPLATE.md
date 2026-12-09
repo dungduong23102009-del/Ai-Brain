@@ -1,0 +1,2 @@
+# Mẫu thêm phong cách
+Tạo thư mục styles/<style-id>/ với PROFILE.md (mục tiêu, visual, motion, camera, audio, script, output, user preferences và phạm vi), REGRESSIONS.md (ID, ngày, nguồn, lỗi, nguyên nhân, phòng ngừa, test, severity, trạng thái, evidence), QA.md (gates và regression mapping), SOURCES.md (provenance, license, uncertainty). Cập nhật INDEX và CHANGELOG. Ghi draft cho đề xuất, không điền giả dữ liệu. Không lấy mặc định style khác làm yêu cầu đã duyệt.
