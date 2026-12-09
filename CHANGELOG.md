@@ -16,3 +16,6 @@ Recovered original user corrections and current request for character-driven hum
 
 ## 2026-12-09 — stop-motion continuity and outdoor reference
 User-confirmed recurrence ST-002/015 and ST-021/026: abrupt dance-to-hold and sparse outdoor set. Added pose continuity and layered blue-sky/cloud reference tests. Status open pending rendered verification.
+
+## 2026-12-09 — corrected outdoor hold presentation checkpoint
+Source patch, 342 newly rendered frames, preserved full 7332-frame presentation timeline and identical encoded audio; integrated six prior caption-corrected clips. Full decode passed. ST-002/015/021/026 fixed-unverified for episode, pending continuous playback, contact and user aesthetic review.
