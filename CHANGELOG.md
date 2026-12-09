@@ -19,3 +19,9 @@ User-confirmed recurrence ST-002/015 and ST-021/026: abrupt dance-to-hold and sp
 
 ## 2026-12-09 — corrected outdoor hold presentation checkpoint
 Source patch, 342 newly rendered frames, preserved full 7332-frame presentation timeline and identical encoded audio; integrated six prior caption-corrected clips. Full decode passed. ST-002/015/021/026 fixed-unverified for episode, pending continuous playback, contact and user aesthetic review.
+
+
+## 2026-12-10 — V6 acting and outdoor-set recurrence
+- User-confirmed recurrence under ST-002/ST-015: the dance-to-still transition in a three-second challenge reads as an unnatural freeze. Prevention now requires an eased settle, foot plant before timing the hold, at least 90 native 30-fps frames held after settling, only subtle breathing/gaze/blink, a delayed partner reaction, and an 8–12-frame release. This timing is episode-specific, not a universal default.
+- User-confirmed recurrence under ST-021/ST-026: the outdoor school background is too sparse. Reaffirm the user-provided cyan-to-turquoise sky, irregular layered cumulus, richer school/landscape dressing, foreground/midground/far depth and restrained parallax; do not add sea/water or repeated circular cloud stamps.
+- Added a Ricks Clips STEM visualization reference to SOURCES.md. Current Codex candidate passes numerical foot-anchor and determinism checks; rendered playback, shadow/contact, background visual QA and user aesthetic approval remain open.
