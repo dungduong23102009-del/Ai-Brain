@@ -15,3 +15,10 @@ Mặc định short dọc 1080x1920 30fps H.264/AAC; brief quyết định. Khô
 
 ## Ensemble acting and educational presentation (user-confirmed 2026-12-09)
 Humour is character-driven, never ridicule of real classmates; preserve approved identities and accessories. Use distinct environments and signature actions, staggered reactions, gaze/eyeline, setup → anticipation → action → held reaction → payoff/callback. Do not make all characters move or face camera at equal intensity. Separate academic explanation from comic beats; show real object, isolate geometry/parameters without hiding evidence; avoid generic slide-like repetition, unnecessary labels and decorative middle-dot punctuation. Original photos remain original; no generated replacements when prohibited. For a locked episode, use exact user-selected staging, audio pronunciation and caption rules; check final assembled media, not only module proof. Keep high-quality warm directional window light, cool fill, local shaded character cards and soft grounded contact shadows, with far-layer parallax where appropriate.
+
+
+## Outdoor campus environment and held acting beat (user-confirmed 2026-12-10)
+- For outdoor school scenes, prefer a saturated cyan/blue upper sky that lightens toward a turquoise horizon, with large irregular layered white cumulus, soft edges and subtle cool blue-gray undersides. Avoid repeated circular cloud stamps and do not introduce sea/water when the reference is sky-only.
+- Avoid bare school sets: add restrained facade/window/entry detail, foliage and ground dressing, with clear foreground/midground/far separation and motivated parallax. Preserve negative space around faces, evidence and captions.
+- Use warm directional key light with cool sky fill, soft cast/contact shadows and readable 2D character-card ink. Avoid flat ambient wash, black AO halos and excessive bloom.
+- For this episode's three-second stop challenge only: decelerate into a planted pose, count the 90-frame hold after the feet have settled, allow only subtle micro-motion, then release over 8–12 frames. Do not generalize this exact timing to other scenes without a brief.
