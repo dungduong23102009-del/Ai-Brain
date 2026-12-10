@@ -45,3 +45,8 @@ Recorded observed proof failures under existing ST-025 and ST-001/002/015 IDs: f
 
 ## 2026-12-10 — V7 eyeline post-patch proof
 Fresh neighbor-frame proof confirms improved upward eyeline and full supporting-character visibility at 238–278, but finds the host crosses into the taller peer at frames 299–300. Recorded under existing ST-001/002/015 IDs; status remains open. Further source patch and direct proof required before SOURCE_READY.
+
+## 2026-12-10 — V7 source-level visual proof passed
+- ST-025: verified the opaque formula panel on direct WebGL raster at 854×480, 1280×720 and 1920×1080; 30 academic layout samples passed and frames 3020/3350/3500 were visually checked.
+- ST-001/002/015: verified Kiệt's upward eyeline toward Huy, Hơn's visibility, and full-card separation across 58 contiguous 30-fps frames 278–335; frames 239/250/264 inspected.
+- Twelve cast lineups and 15 motion proof clips across seven modules were reviewed; all clips decode at 30 fps. This is source-level proof only. Full 7,332-frame V7 render, locked-audio identity check, full decode, continuous playback/listening and user aesthetic approval remain pending.
