@@ -68,3 +68,7 @@ Before further renovation, capture V7 source and encoded baseline hashes, all sc
 ## Subsequent V7-based cut review (2026-12-10)
 - G2–G4: Check actor entry, exit and screen-direction continuity at full native frame rate. Audit hand targets, silhouettes, desk clearance and prop orientation across the establishing shot, overhead insert and return. Include a paired motion review of early and late beats, with shot-specific action/reaction and justified camera or transition choices.
 - G5: When a brief calls for a single caption row, verify every encoded cue has at most one centered line, including long Vietnamese and bilingual passages. Check width, outline clearance, diacritics and karaoke in both master and preview. Use audio-derived grouping/advance without dropping words or flattening mathematical text.
+
+## Final-polish episode gates (2026-12-10)
+- G2–G4: When a portal is revised into a solid wall, verify occlusion at the portal edges, floor and ceiling from every used angle and at frame-range boundaries. Inspect local lighting, trim and contact, retain actor paths and the existing adjacent-scene environments. Check presenter visibility throughout any move into a top-down view.
+- G4–G5: Size coordinate labels and the active calculation against the actual 960 × 540 preview as well as the master. Confirm a consistent origin and color mapping, no caption overlap and no changes to verified source data.
