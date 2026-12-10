@@ -78,3 +78,6 @@ Recorded open recurrences under ST-002/011/015/020/025/026 for ensemble entrance
 
 ## 2026-12-10 — Final-polish episode review
 Recorded open recurrences under ST-003/005/025/026 for an exposed rear opening in an ensemble segment, presenter framing during a top-down swing and small academic labels in the review file. Added final-size and adjacent-frame QA. Compared published reference material on staging, physical demonstration and axes-to-components visualization ([staging](https://www.youtube.com/watch?v=u-SXLaQGg50), [physical demo](https://www.youtube.com/watch?v=QlDPMzGmYac), [coordinates](https://www.3blue1brown.com/lessons/vectors)). No new render or artistic approval is asserted.
+
+## 2026-12-10 — Final-pass effects and music feedback
+Recorded an open ST-014/ST-015 recurrence for insufficient SFX/VFX in the user's review and a requested playful, gentle replacement score. Added frame-based cue evidence and comparative listening checks. Dialogue, timing and karaoke remain locked independently of the new mix. No render or mix verification is claimed.
