@@ -33,3 +33,6 @@ Source patch, 342 newly rendered frames, preserved full 7332-frame presentation 
 - EFG scene: 1,039 frames; 342 affected yard frames newly rendered and 697 unchanged frames reused; cue alignment and full decode passed.
 - Full 11-segment presentation: 7,332 frames, 244.4 seconds, 30 fps. Native 854x480 SHA-256 0aca16ca651191576d9356e6f80741d26c85ce6a8aaf6fdc63eb1f9f4dfc85d0; 1080p 1920x1080 SHA-256 0795f40e5d2404c2e4011ac7779c2279936fae90d4fc139f50c0cab0447b7e00; both decode checks passed; audio bitstream identical to V4.
 - Static proof frames and final contact sheets inspected. Continuous real-time playback/listening and user aesthetic approval remain pending. See style QA and delivery-v6/DELIVERY_QA.json in the production workspace.
+
+## 2026-12-10 — Full-film renovation feedback
+Recorded expanded episode scope under existing ST-001/002/004/015/021/025/026 IDs: all-scene environments, distinct cast heights/accessories, situational pair comedy, upward eyeline to taller peer, richer academic staging. Require segment-by-segment coverage and actual render evidence; status open. Previous revision remains backup.
