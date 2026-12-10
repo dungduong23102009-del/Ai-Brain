@@ -39,3 +39,6 @@ Recorded expanded episode scope under existing ST-001/002/004/015/021/025/026 ID
 
 ## 2026-12-10 — Render environment recovery
 Added ST-027 and backend preflight QA: browser subprocess failure is distinct from physical GPU health. Project-local capture/QA scripts changed from forced SwiftShader to default hardware acceleration; isolated WebGL2 draw/readback, three scene screenshots, academic layout QA, and 17-frame ensemble review passed in direct shell. No system driver or security setting changed. Full-film rendering and agent-sandbox execution still need independent checks.
+
+## 2026-12-10 — V7 direct proof findings
+Recorded observed proof failures under existing ST-025 and ST-001/002/015 IDs: formula overlays are visually crossed by background set dressing in academic frames 3020/3350/3500; taller-peer introduction does not visibly communicate the host's upward eyeline and has partial character occlusion at ensemble frames 239/248/264. Source/QA fixes and new proof are pending; no SOURCE_READY or full render authorized.
