@@ -42,3 +42,6 @@ Added ST-027 and backend preflight QA: browser subprocess failure is distinct fr
 
 ## 2026-12-10 — V7 direct proof findings
 Recorded observed proof failures under existing ST-025 and ST-001/002/015 IDs: formula overlays are visually crossed by background set dressing in academic frames 3020/3350/3500; taller-peer introduction does not visibly communicate the host's upward eyeline and has partial character occlusion at ensemble frames 239/248/264. Source/QA fixes and new proof are pending; no SOURCE_READY or full render authorized.
+
+## 2026-12-10 — V7 eyeline post-patch proof
+Fresh neighbor-frame proof confirms improved upward eyeline and full supporting-character visibility at 238–278, but finds the host crosses into the taller peer at frames 299–300. Recorded under existing ST-001/002/015 IDs; status remains open. Further source patch and direct proof required before SOURCE_READY.
