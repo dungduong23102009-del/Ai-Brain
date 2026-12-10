@@ -25,3 +25,11 @@ Source patch, 342 newly rendered frames, preserved full 7332-frame presentation 
 - User-confirmed recurrence under ST-002/ST-015: the dance-to-still transition in a three-second challenge reads as an unnatural freeze. Prevention now requires an eased settle, foot plant before timing the hold, at least 90 native 30-fps frames held after settling, only subtle breathing/gaze/blink, a delayed partner reaction, and an 8–12-frame release. This timing is episode-specific, not a universal default.
 - User-confirmed recurrence under ST-021/ST-026: the outdoor school background is too sparse. Reaffirm the user-provided cyan-to-turquoise sky, irregular layered cumulus, richer school/landscape dressing, foreground/midground/far depth and restrained parallax; do not add sea/water or repeated circular cloud stamps.
 - Added a Ricks Clips STEM visualization reference to SOURCES.md. Current Codex candidate passes numerical foot-anchor and determinism checks; rendered playback, shadow/contact, background visual QA and user aesthetic approval remain open.
+
+
+## 2026-12-10 — V6 integrated render and delivery
+- Combined the Codex acting patch with the sky/campus patch authored in the Antigravity workspace via Gemini CLI fallback; Codex reviewed the integration. The Antigravity IDE agent panel itself did not run in this remote session.
+- Acting beat: 16-frame eased settle, 90-frame planted hold (3 seconds at 30 fps), 10-frame release; numerical sole-anchor drift 0 and deterministic model check passed.
+- EFG scene: 1,039 frames; 342 affected yard frames newly rendered and 697 unchanged frames reused; cue alignment and full decode passed.
+- Full 11-segment presentation: 7,332 frames, 244.4 seconds, 30 fps. Native 854x480 SHA-256 0aca16ca651191576d9356e6f80741d26c85ce6a8aaf6fdc63eb1f9f4dfc85d0; 1080p 1920x1080 SHA-256 0795f40e5d2404c2e4011ac7779c2279936fae90d4fc139f50c0cab0447b7e00; both decode checks passed; audio bitstream identical to V4.
+- Static proof frames and final contact sheets inspected. Continuous real-time playback/listening and user aesthetic approval remain pending. See style QA and delivery-v6/DELIVERY_QA.json in the production workspace.
