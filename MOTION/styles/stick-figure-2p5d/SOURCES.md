@@ -6,3 +6,27 @@ V4 audit theo skill: 10/24 numerical checks trong sample range, 8/21 measured pa
 
 ## Episode reference added 2026-12-10
 - Ricks Clips, “This Shape Saved Roller Coasters” (1:04): https://www.youtube.com/watch?v=QlDPMzGmYac. Use as a high-level STEM storytelling/physical-demonstration reference: make a physical principle visible before explaining it, and let the model reveal the geometry. Do not copy its shots, characters, models, dialogue, assets, audio or edit sequence.
+
+
+## Full-film renovation research added 2026-12-10
+### Selected video references
+The following six were selected as transferable references, not templates to copy. Five Ricks Clips items have local MP4/frame and/or script-analysis material in the project's private reference workspace; the sixth is a complementary geometry/character-animation reference whose full frame-by-frame analysis was not performed in this session.
+- Ricks Clips, “Why Perfect Railroads Don't Work” (65 s): https://www.youtube.com/watch?v=7xS87iActkU — use terrain depth, camera following the physical mechanism, warm interior lighting and close-up evidence inserts.
+- Ricks Clips, “This Shape Saved Roller Coasters” (63 s): https://www.youtube.com/watch?v=QlDPMzGmYac — use physical demonstration before explanation, a clear wide-to-close camera path and a visible geometry payoff.
+- Ricks Clips, “Why the Second Draw Always Wins” (56 s): https://www.youtube.com/watch?v=LC8hYwUZ-kU — use a paradoxical opening, delayed explanation and a strong narrative payoff; adapt pacing for a longer Vietnamese ensemble film.
+- Ricks Clips, “Why Sailors Carried Storm Oil” (65 s): https://www.youtube.com/watch?v=Mz72MuPgnGY — use warm/cool environmental contrast, material texture and effects that communicate physical action.
+- Ricks Clips, “Your Brain's Secret Idea Zone” (39 s): https://www.youtube.com/watch?v=PL-Yro2meY4 — use focused light, controlled overlays and a clear visual hierarchy for abstract concepts.
+- Alan Becker, “Animation vs. Geometry” (9:02): https://www.youtube.com/watch?v=VEJWE6cpqw0 — complementary reference for character-driven interaction with geometric concepts, not for the 2.5D environment style.
+
+TubeAlfred supplied current titles, channel and duration metadata for these six. Its transcript field was empty for these videos; detailed Ricks script/visual observations therefore rely on the existing private local dataset and its reports, not on a claimed new full transcript review. Do not infer retention or causation from view counts. Do not copy scripts, characters, shot sequences, models, music or assets.
+
+### Open-source skills and technical references read
+- mromidev/claude-animated-shorts: https://github.com/mromidev/claude-animated-shorts — read the root skill and STYLE_BIBLE; adapt the story-beat, 2D-card/3D-world, camera and lighting concepts. Its short vertical format, English-only/no-caption defaults do not override the user's horizontal Vietnamese brief. Reference media is for private study; do not copy.
+- OpenMontage: https://github.com/OpenMontageInc/OpenMontage — inspected repository overview and production-skill structure; use only the relevant script/scene-plan/math-animation workflow. Repository is AGPL-3.0; do not import code without license review.
+- HyperFrames: https://github.com/heygen-com/hyperframes — inspected repository overview; use its agentic video workflow and HTML-to-video production concepts only where they fit the existing project. Repository is Apache-2.0.
+- iart-ai/motion-skills: https://github.com/iart-ai/motion-skills — inspected repository overview; relevant packs are explainer-video, isometric-animation and diagram-animation. Repository is MIT.
+- video-talkcraft: https://github.com/Vincentwei1021/video-talkcraft — read the skill and README; adopt voice-first SHOTBOOK planning, word-level timing, semantic beats, anti-slideshow camera and staged QA. License is PolyForm Noncommercial 1.0.0; review terms before copying code.
+- Three.js materials and lighting: https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/web-engines/threejs-materials-lighting/SKILL.md — use PBR materials, hemisphere fill plus directional key, fitted PCF shadow camera, sRGB color textures and one deliberate tone-mapping/output owner.
+- Three.js ambient contact shading: https://github.com/linegel/threejs-complete-set-of-skill/blob/main/skills/threejs-ambient-contact-shading/SKILL.md — treat AO as indirect-light visibility only; do not multiply direct light, emission or UI; omit expensive screen AO if its edge/cost gates fail; avoid black halos.
+
+These sources were read as references on 2026-12-10. No third-party code or media was copied into the project in this research pass. User-specific caption, voice, aspect-ratio, pacing and duration requirements take precedence over external skill defaults.
