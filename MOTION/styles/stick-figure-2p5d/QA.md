@@ -72,3 +72,6 @@ Before further renovation, capture V7 source and encoded baseline hashes, all sc
 ## Final-polish episode gates (2026-12-10)
 - G2–G4: When a portal is revised into a solid wall, verify occlusion at the portal edges, floor and ceiling from every used angle and at frame-range boundaries. Inspect local lighting, trim and contact, retain actor paths and the existing adjacent-scene environments. Check presenter visibility throughout any move into a top-down view.
 - G4–G5: Size coordinate labels and the active calculation against the actual 960 × 540 preview as well as the master. Confirm a consistent origin and color mapping, no caption overlap and no changes to verified source data.
+
+## Episode final audiovisual review addition (2026-12-10)
+- G3/G5: Use a frame-anchored effects sheet with an observable action, visual effect, matching sound and expected use. Review comparable before/after sections with final encoded picture/sound at 1×. Identify inaudible or invisible cues, confirm visual/foley sync and confirm the music yields to dialogue on speaker and headphones. Verify original dialogue files/placement separately from the intentionally changed soundtrack and report integrated LUFS/true peak for the final mix.
