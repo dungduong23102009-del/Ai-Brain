@@ -23,3 +23,7 @@ Supplemental gates (2026-12-09): G0 compile recovered feedback as a private requ
 
 ## Render backend preflight (ST-027; 2026-12-10)
 Before long capture, test a fresh isolated browser profile in the intended runtime context: WebGL2 draw/readback without errors, actual scene ready flag, nonblank screenshot and a representative layout/cue test. Prefer default working hardware acceleration; do not force software rendering or weaken sandbox/security without a specific justified requirement. If the agent's isolated environment fails but direct-shell preflight passes, keep source editing inside its authorized workspace and run render/QA separately via the authorized direct shell. Preserve old capture scripts; report untested contexts and do not infer physical GPU failure from a browser subprocess crash.
+
+## V7 visual-proof recurrence gates (2026-12-10)
+- ST-025: In addition to DOM bounding boxes, inspect 3D occlusion against every math/formula/table overlay at native raster. Required V7 frames 3020, 3350, 3500 plus adjacent frames, three viewports. No background fixture, shadow or geometry may cross formula glyphs, label leaders or data rows.
+- ST-001/002/015: In the taller-peer introduction, inspect the host's visible head orientation and pupil/eye line, lateral separation from the quiet supporting character, relative physical height and camera framing at frames 224–300. A source variable or coordinate test is insufficient; inspect raster and native-rate motion.
