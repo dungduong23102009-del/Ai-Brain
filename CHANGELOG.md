@@ -81,3 +81,6 @@ Recorded open recurrences under ST-003/005/025/026 for an exposed rear opening i
 
 ## 2026-12-10 — Final-pass effects and music feedback
 Recorded an open ST-014/ST-015 recurrence for insufficient SFX/VFX in the user's review and a requested playful, gentle replacement score. Added frame-based cue evidence and comparative listening checks. Dialogue, timing and karaoke remain locked independently of the new mix. No render or mix verification is claimed.
+
+## 2026-12-10 — Effects coverage and editor research
+Expanded the open ST-014/ST-015 episode feedback into coverage across all 11 scene modules, with scene-based layer checks and comparable playback tests. Added public editor tutorials on Foley layering, audio bridges, match cuts and on-screen interaction. Private library links and assets were excluded. No new mix or render was tested.
