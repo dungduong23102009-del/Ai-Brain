@@ -72,3 +72,6 @@ Recorded open recurrences under ST-002/005/011/015/023/025/026/029. Compared sev
 
 ## 2026-12-10 — Episode shot storyboard handoff
 The user requested a shot-by-shot planning pass for the STEM explanation and selected ensemble introductions. Each proposed shot specifies framing, on-screen action and reaction or visual emphasis anchored to the locked baseline dialogue. Timing inside a cue remains provisional until checked against the actual audio. This is an episode-specific planning update. Existing regression statuses remain open pending rendered tests.
+
+## 2026-12-10 — V7-based cut continuity and subtitle feedback
+Recorded open recurrences under ST-002/011/015/020/025/026 for ensemble entrances and exits, desk and notebook staging, uneven action and camera craft across the film, and the episode-specific single-row karaoke requirement. Added native-frame continuity, prop orientation and final-size row-fit checks. Sample/source review and full decode were performed. No repaired export is asserted.
