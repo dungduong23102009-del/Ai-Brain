@@ -66,3 +66,6 @@ Corrected ending ensemble-introduction placement (supersedes prior opening inter
 
 ## V7 creative baseline correction
 User-confirmed preference for V7 art direction and script; restrict subsequent renovation to targeted environmental, lighting, acting, comic timing, camera, effects and verified corrections. Added recurrence to existing IDs and QA gate. A sampled contact sheet of the delivered V7 was inspected; no continuous playback/listening or new render verified. No private script or asset published.
+
+## 2026-12-10 — V7-based episode visual and caption recurrence
+Recorded open recurrences under ST-002/005/011/015/023/025/026/029. Compared seven user image crops with encoded frames and reviewed samples from all 11 matched segments against the V7 baseline. Updated the QA gates for mixed-language word timing, prop function, desk staging, architectural continuity and the physical-to-mathematical reveal. No video changes or user aesthetic approval are claimed.
