@@ -62,3 +62,7 @@ Fresh neighbor-frame proof confirms improved upward eyeline and full supporting-
 
 ## 2026-12-10 — next full-film revision clarification
 Corrected ending ensemble-introduction placement (supersedes prior opening interpretation), V7 baseline preference and selective V8 math reuse; refined caption/no-UI requirements, consistent character height and lead voice direction, multi-angle product reference and coordinate checks. Appended to existing regression IDs and QA. User-confirmed requirements only; no new media or paid synthesis verified. Private names, files, paths and dialogue excluded from this update.
+
+
+## V7 creative baseline correction
+User-confirmed preference for V7 art direction and script; restrict subsequent renovation to targeted environmental, lighting, acting, comic timing, camera, effects and verified corrections. Added recurrence to existing IDs and QA gate. A sampled contact sheet of the delivered V7 was inspected; no continuous playback/listening or new render verified. No private script or asset published.
