@@ -36,3 +36,6 @@ Source patch, 342 newly rendered frames, preserved full 7332-frame presentation 
 
 ## 2026-12-10 — Full-film renovation feedback
 Recorded expanded episode scope under existing ST-001/002/004/015/021/025/026 IDs: all-scene environments, distinct cast heights/accessories, situational pair comedy, upward eyeline to taller peer, richer academic staging. Require segment-by-segment coverage and actual render evidence; status open. Previous revision remains backup.
+
+## 2026-12-10 — Render environment recovery
+Added ST-027 and backend preflight QA: browser subprocess failure is distinct from physical GPU health. Project-local capture/QA scripts changed from forced SwiftShader to default hardware acceleration; isolated WebGL2 draw/readback, three scene screenshots, academic layout QA, and 17-frame ensemble review passed in direct shell. No system driver or security setting changed. Full-film rendering and agent-sandbox execution still need independent checks.
