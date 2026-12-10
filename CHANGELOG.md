@@ -69,3 +69,6 @@ User-confirmed preference for V7 art direction and script; restrict subsequent r
 
 ## 2026-12-10 — V7-based episode visual and caption recurrence
 Recorded open recurrences under ST-002/005/011/015/023/025/026/029. Compared seven user image crops with encoded frames and reviewed samples from all 11 matched segments against the V7 baseline. Updated the QA gates for mixed-language word timing, prop function, desk staging, architectural continuity and the physical-to-mathematical reveal. No video changes or user aesthetic approval are claimed.
+
+## 2026-12-10 — Episode shot storyboard handoff
+The user requested a shot-by-shot planning pass for the STEM explanation and selected ensemble introductions. Each proposed shot specifies framing, on-screen action and reaction or visual emphasis anchored to the locked baseline dialogue. Timing inside a cue remains provisional until checked against the actual audio. This is an episode-specific planning update. Existing regression statuses remain open pending rendered tests.
