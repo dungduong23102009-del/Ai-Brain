@@ -58,3 +58,7 @@ Fresh neighbor-frame proof confirms improved upward eyeline and full supporting-
 - Added a five-pass full-film QA gate covering story/math, cast/acting, environments/camera, audio/captions and the assembled export.
 - Read current Ricks Clips references and the named open-source animation/lighting skills; recorded source limits and licensing notes. No third-party code or reference media copied.
 - Status of all new V8 findings: open. No new video render, paid voice synthesis or user aesthetic approval is claimed by this knowledge update.
+
+
+## 2026-12-10 — next full-film revision clarification
+Corrected ending ensemble-introduction placement (supersedes prior opening interpretation), V7 baseline preference and selective V8 math reuse; refined caption/no-UI requirements, consistent character height and lead voice direction, multi-angle product reference and coordinate checks. Appended to existing regression IDs and QA. User-confirmed requirements only; no new media or paid synthesis verified. Private names, files, paths and dialogue excluded from this update.

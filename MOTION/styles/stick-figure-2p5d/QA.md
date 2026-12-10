@@ -45,3 +45,7 @@ Before long capture, test a fresh isolated browser profile in the intended runti
 - **Pass 5 — assembled-film audit:** watch and listen to the entire encoded film at real speed; check all joins, continuity, repeated frames, black frames, final frame, caption transitions, audio sync, duration (180–240 seconds), 16:9 dimensions, 30 fps, stream metadata and full decode. Repeat the relevant pass after any P0/P1 fix. Record pass/fail/unknown with frame/time evidence; five review passes do not imply aesthetic approval.
 
 A pass based only on source inspection, static frames, contact sheets or successful decoding must be labelled accordingly. If continuous playback/listening was not performed, mark it unknown rather than pass.
+
+
+## Next revision clarification gate (2026-12-10)
+Supersedes the earlier Pass 1 opening-roll-call location: lead-partner hook FIRST, academic story next, individual personality-based ensemble mini-hooks at the END. Verify all participants appear and no names are invented. Confirm V7 engineering baseline and selective V8 math reuse by source manifest. Verify no repeated burned-in caption/text layers, no decorative UI subtitle boxes/name badges, correct active-word alignment and meaningful math punctuation. Compare the physical model to multi-angle photos; label every mathematical vertex with verified coordinate data in staged readable groups. Five genuine review-and-fix rounds, with evidence and a final whole-file check; do not claim human-like playback/listening if unavailable. All newly reported regressions remain open until tested.
