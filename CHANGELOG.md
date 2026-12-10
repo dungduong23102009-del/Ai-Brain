@@ -50,3 +50,11 @@ Fresh neighbor-frame proof confirms improved upward eyeline and full supporting-
 - ST-025: verified the opaque formula panel on direct WebGL raster at 854×480, 1280×720 and 1920×1080; 30 academic layout samples passed and frames 3020/3350/3500 were visually checked.
 - ST-001/002/015: verified Kiệt's upward eyeline toward Huy, Hơn's visibility, and full-card separation across 58 contiguous 30-fps frames 278–335; frames 239/250/264 inspected.
 - Twelve cast lineups and 15 motion proof clips across seven modules were reviewed; all clips decode at 30 fps. This is source-level proof only. Full 7,332-frame V7 render, locked-audio identity check, full decode, continuous playback/listening and user aesthetic approval remain pending.
+
+
+## 2026-12-10 — V8 full-film renovation feedback and research
+- Added user-confirmed recurrences under ST-001/002/004/005/011/015/025/026 for character scale, pacing/comedy, lighting, hook clarity, captions, actual 3D product representation, coordinate evidence and distinct environments.
+- Added ST-028 for Vibi provider provenance and per-character voice identity; added ST-029 for separating the actual handmade 3D product from its idealized Oxyz model.
+- Added a five-pass full-film QA gate covering story/math, cast/acting, environments/camera, audio/captions and the assembled export.
+- Read current Ricks Clips references and the named open-source animation/lighting skills; recorded source limits and licensing notes. No third-party code or reference media copied.
+- Status of all new V8 findings: open. No new video render, paid voice synthesis or user aesthetic approval is claimed by this knowledge update.
