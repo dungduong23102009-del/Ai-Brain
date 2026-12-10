@@ -27,3 +27,5 @@ Before long capture, test a fresh isolated browser profile in the intended runti
 ## V7 visual-proof recurrence gates (2026-12-10)
 - ST-025: In addition to DOM bounding boxes, inspect 3D occlusion against every math/formula/table overlay at native raster. Required V7 frames 3020, 3350, 3500 plus adjacent frames, three viewports. No background fixture, shadow or geometry may cross formula glyphs, label leaders or data rows.
 - ST-001/002/015: In the taller-peer introduction, inspect the host's visible head orientation and pupil/eye line, lateral separation from the quiet supporting character, relative physical height and camera framing at frames 224–300. A source variable or coordinate test is insufficient; inspect raster and native-rate motion.
+
+- ST-001/002/015 continuation: for the taller-peer introduction, inspect approach and exit frames 278–335, especially 299/300 and 335/336. The host must not cross into the taller peer's silhouette; both faces, height difference and card outlines remain readable. Check world-space separation and rendered silhouette; avoid snap at the scene transition.
