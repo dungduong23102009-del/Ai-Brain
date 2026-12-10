@@ -75,3 +75,6 @@ The user requested a shot-by-shot planning pass for the STEM explanation and sel
 
 ## 2026-12-10 — V7-based cut continuity and subtitle feedback
 Recorded open recurrences under ST-002/011/015/020/025/026 for ensemble entrances and exits, desk and notebook staging, uneven action and camera craft across the film, and the episode-specific single-row karaoke requirement. Added native-frame continuity, prop orientation and final-size row-fit checks. Sample/source review and full decode were performed. No repaired export is asserted.
+
+## 2026-12-10 — Final-polish episode review
+Recorded open recurrences under ST-003/005/025/026 for an exposed rear opening in an ensemble segment, presenter framing during a top-down swing and small academic labels in the review file. Added final-size and adjacent-frame QA. Compared published reference material on staging, physical demonstration and axes-to-components visualization ([staging](https://www.youtube.com/watch?v=u-SXLaQGg50), [physical demo](https://www.youtube.com/watch?v=QlDPMzGmYac), [coordinates](https://www.3blue1brown.com/lessons/vectors)). No new render or artistic approval is asserted.
