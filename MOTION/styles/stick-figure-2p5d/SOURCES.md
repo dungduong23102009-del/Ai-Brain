@@ -30,3 +30,9 @@ TubeAlfred supplied current titles, channel and duration metadata for these six.
 - Three.js ambient contact shading: https://github.com/linegel/threejs-complete-set-of-skill/blob/main/skills/threejs-ambient-contact-shading/SKILL.md — treat AO as indirect-light visibility only; do not multiply direct light, emission or UI; omit expensive screen AO if its edge/cost gates fail; avoid black halos.
 
 These sources were read as references on 2026-12-10. No third-party code or media was copied into the project in this research pass. User-specific caption, voice, aspect-ratio, pacing and duration requirements take precedence over external skill defaults.
+
+## Final audiovisual research — editor tutorials (2026-12-10)
+- [Jacob Nordin — Sound Design for Cinematic Filmmaking](https://www.youtube.com/watch?v=I66_LmOTlSk), transcript and chapter markers inspected: keep dialogue dominant, layer environmental tone and synchronized props separately, use sound bridges and quiet moments to shape transitions.
+- [Nick Lov — How to layer sound design, foley, and ambience](https://www.youtube.com/watch?v=7oaxMU0Dukk) and [Foley Artists](https://www.youtube.com/watch?v=U_tqB4IZvMk), transcripts inspected: audition individual layers and their combined effect, and perform contact sounds against picture with a clear sync point.
+- [Ben Marriott — This Animation Technique Works Every Time](https://www.youtube.com/watch?v=ythBGTLjot8), transcript inspected: connect shots through a shared shape, composition or direction of travel. Reserve pronounced moves for useful connections.
+- [Film Riot — 5 Overlooked Tips for VFX](https://www.youtube.com/watch?v=y3Kt1XfUHAo), transcript inspected: visible illumination and material or actor reaction help an effect belong to its shot. Adapt this to small contact shadows, local reflections and consistent occlusion in stylized 2.5D.
