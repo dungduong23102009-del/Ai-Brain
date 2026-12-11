@@ -104,3 +104,8 @@ User-confirmed Vibi as primary voice provider for all Motion video styles. Added
 - Recorded RBX-001 (ASCII-only Vietnamese token normalization) and RBX-002 (Roblox `SetAfter` actors are not fully covered by generic stage gates).
 - Source YouTube video and transcript were inaccessible in this review; profile provenance is limited to the uploaded ZIP.
 - No third-party code or media copied into Ai-Brain. Synthetic fixture test for the adapted timeline normalizer passed 17/17 Vietnamese syllable-token matches; real Vibi/Whisper audio and full-film QA remain open.
+
+## 2026-12-11 — Rick Clips 2.5D: Animated Shorts Kit Vietnamese v4 transfer
+- User requested integration based on the supplied adapted skill and independent Antigravity 2.5D sample. Added style-specific SKILL entry and KIT_V4_ADOPTION decision/evidence record, linked from profile/index, updated QA, sources and existing ST-023/ST-011 regression guidance.
+- Adopted modular engine/story contract, semantic camera and object proof, staged 10s pilot, Lite/Full-equivalent lighting comparison, hard gate coverage and Vietnamese alignment checks; preserve existing visual identity, episode locks, Vibi-first policy and Roblox independence.
+- Outer/inner ZIP CRC checks, synthetic Vietnamese timeline fixture and full sample decode passed. Sample still review only (26 frames); real audio alignment/listening, continuous playback, source integration/render, factual verification and aesthetics remain unverified. Public repo contains original methodology only, not third-party code/media or private scripts.

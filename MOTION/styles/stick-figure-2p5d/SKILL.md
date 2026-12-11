@@ -1,0 +1,21 @@
+---
+name: motion-rick-clips-2p5d
+description: Produce or upgrade Vietnamese-first Rick Clips-inspired 2D stick figures in 3D toon worlds using Motion and selected Animated Shorts Kit v4 techniques. Use only when style stick-figure-2p5d is selected or the task explicitly studies it.
+---
+
+# Motion — Rick Clips 2.5D production skill
+
+## Entry and boundaries
+Read latest main of Ai-Brain, AGENTS, Motion INDEX, LEARNING_PROTOCOL, STYLE_SELECTION, GLOBAL_REGRESSIONS, VOICE_POLICY and this style's PROFILE, REGRESSIONS, QA, SOURCES and KIT_V4_ADOPTION. Record SHA and applicable ST IDs in handoff. No default style; do not use Roblox models, story or look. User-specific instructions and approved cast/script/voice take priority.
+
+## Production
+1. Establish format, language, audience, duration, source and locked assets. Research factual claims; keep quantities and units tied to actual sources. Vietnamese narration natural, pronunciation sheet for acronyms/numbers; avoid translating English timing rules. Write a visual hook, show cause/effect through physical objects and actions, escalate evidence, return to the opening question. Story duration from brief and final audio, not the source kit's 45–65s heuristic.
+2. Create shotbook: cue ID/VO, purpose, action/reaction, visible evidence, set, camera subject/framing/path, look, captions, SFX, QA. Choose camera movement to reveal information: establish, push to detail, follow action, pull back to scale; use long takes, motivated cuts or occlusion wipes. No mandatory constant camera movement.
+3. Voice-first: Vibi primary; verify actual voice IDs and cost authorization. Preserve locked takes. Align final audio using Vietnamese ASR and corrected Unicode matching, review every mismatch/marker, separate approved caption text from transcript. Event clock shared by pose, camera, VFX, Foley and captions. No synthesis cost or fallback without authorization.
+4. Build reusable engine modules for rigs, stage/anchors, camera, light, environment kits, render and checks; keep individual episodes as timeline/stage/takes/set/look/solids and version manifests or equivalent. Local v4 kit may be used after permission, dependency and runtime preflight; never blindly overwrite existing source. If unavailable, implement compatible behavior in the existing renderer.
+5. Art: flat inked character cards, distinctive asymmetry/expressions/wardrobe, thin limbs, readable gaze and 3D surroundings; hero objects detailed and physically anchored. Separate foreground/midground/far; purposeful props, coherent scale, readable world labels. Warm practical interior or saturated cool technical environment where motivated; key/fill and full-set shadows. Compare Lite/Full-equivalent lighting with equal frames, retain best. Full face shading follows lighting/camera per frame; check mirrored rigs and AO interactions. Avoid random clutter and neon/bloom over evidence.
+6. New short: build representative ~10s proof first, include action + camera + material/lighting + caption (when voiced). Run preflight and applicable collision/floor/camera/crop/occlusion gates, inspect all actors covered and native contact frames, compare same-beat baseline/candidate and review real-time if possible. Await approval before extending unless user explicitly authorized full production. For existing locked videos, patch relevant modules and run regression proof instead of replacing the video.
+7. Full production: separate agent ownership (rig, sets/look, stage, camera, language/audio, independent QA); revisioned engine and episode; only change shared engine after checking downstream episodes. Check every scene and full encoded output. Report actual checks with expected/actual, timestamp/frame, pass/fail/unknown, limitations; do not equate decode or stills with viewing/listening or approval.
+
+## Local kit map (optional, not bundled)
+User-held Animated Shorts Kit Vietnamese v4: references/01_WORKFLOW, 02_STORY_FORMULA, 03_CAMERA_GRAMMAR, 04_SHAPE_GUIDE, 05_AGENT_TEAM, 06_CHECKS, 07_BASIC_LIGHT, 08_PREMIUM_LIGHT, library/ricks-clips, code/src/engine/ENGINE.md, tools/timeline.py, videos/01_example. Use Rick Clips branch only; shared checks containing Roblox-specific plot rules are not Rick Clips requirements. Inspect actual files and licensing before executing. See adoption record and QA for detailed coverage.
