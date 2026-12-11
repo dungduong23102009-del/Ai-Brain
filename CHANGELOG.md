@@ -112,3 +112,9 @@ User-confirmed Vibi as primary voice provider for all Motion video styles. Added
 
 ## 2026-12-11 — three-agent Motion team
 User-confirmed team composition: ChatGPT or Dot, Codex, Antigravity only as default roles. Added AGENT_ROLES.md with delegated responsibilities, module ownership, cross-review, handoff and role regression criteria; linked agent/project/index instructions. Gemini/Claude historical records preserved; Vibi voice policy unchanged. Documentation only; actual multi-agent execution not yet tested.
+
+
+## 2026-12-11 — Motion project file organization
+- Added a global file/folder organization standard for the multi-style Motion workspace, including project scaffolding, naming/revision, asset provenance, render output, handoffs and safe migration.
+- Required agents to read the standard before Motion work and linked it from the index and ChatGPT Project instructions.
+- Local workspace inventory was documented with project indexes. Legacy version folders were not mass-moved or deleted because their path dependencies and approved status were not fully verified. Documentation/indexing only; no render or aesthetic QA claimed.
