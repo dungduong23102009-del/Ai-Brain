@@ -7,3 +7,5 @@ Yêu cầu mới của người dùng ưu tiên; phân biệt quy tắc chung, p
 Trước khi giao video, đối chiếu tất cả lỗi liên quan với checklist QA và báo bằng chứng/điểm chưa kiểm. Các agent khác phải được giao URL repo, style ID, SHA và cùng giao thức; không chỉ truyền tóm tắt. Repo public: tuyệt đối không ghi token, dữ liệu cá nhân, tên thành viên, kịch bản riêng, tài sản chưa được phép phân phối. Không tự thay đổi quyền repo. Khi thêm phong cách, dùng mẫu trong MOTION/templates; không trộn quy tắc các phong cách.
 
 Vibi là nhà cung cấp giọng nói chính cho mọi video Motion có lời kể hoặc thoại, áp dụng cho tất cả phong cách hiện tại và tương lai (user-confirmed 2026-12-11). Đọc MOTION/VOICE_POLICY.md; không tự chuyển sang ElevenLabs, Piper hay TTS khác khi Vibi không khả dụng. Chỉ dùng ngoại lệ do người dùng chấp thuận; bảo toàn audio đã duyệt và xin duyệt chi phí trước khi gọi dịch vụ tính phí.
+
+Đội ngũ mặc định chỉ gồm ChatGPT hoặc Dot (điều phối), Codex (kỹ thuật), Antigravity (mỹ thuật). Đọc MOTION/AGENT_ROLES.md trước phân công; không tự giao việc cho Gemini/Claude. Kiểm định chéo, một điều phối chính và không ghi chồng file.
