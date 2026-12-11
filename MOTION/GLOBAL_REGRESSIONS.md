@@ -7,3 +7,8 @@
 - Phòng ngừa: STYLE_SELECTION.md; không có default toàn dự án; khi chưa chọn, hỏi trước dựng; khi đã chọn hoặc đang tiếp tục video đã khóa style, không hỏi lại. Không áp luật riêng style lên style khác.
 - Regression: video mới chưa style → hỏi; video mới nêu style → không hỏi; sửa video có style → giữ style; style mới rõ → tạo draft; chỉ nghiên cứu skill → không ép chọn; hybrid rõ → ghi phạm vi; video mới sau một video khác → không kế thừa ngầm.
 - Trạng thái: fixed-unverified (đã cập nhật quy tắc tài liệu; chưa kiểm thử hành vi thực tế của các agent qua phiên mới). Kiểm tra lại file và commit không thay thế kiểm thử hành vi.
+
+## GL-002 — lựa chọn nhà cung cấp giọng nói
+- Ngày: 2026-12-11; nguồn: yêu cầu trực tiếp người dùng (user-confirmed), scope global, P1. Phản hồi xác định Vibi là nhà cung cấp chính cho mọi video; trước đó hồ sơ Cutaway để nhà cung cấp tùy chọn. ST-028 ghi nhận trường hợp cụ thể trước đây; không nhân bản lịch sử lỗi đó.
+- Phòng ngừa và regression: VOICE_POLICY.md; mặc định Vibi, không tự fallback, kiểm provider provenance, credit, voice mapping, audio/timing. Không thay giọng hoặc audio đã duyệt nếu không được yêu cầu.
+- Trạng thái: fixed-unverified (quy tắc tài liệu được sửa; chưa thực hiện synthesis hoặc kiểm thử hành vi agent).

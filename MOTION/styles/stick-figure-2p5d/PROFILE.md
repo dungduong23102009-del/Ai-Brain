@@ -46,3 +46,6 @@ Humour is character-driven, never ridicule of real classmates; preserve approved
 
 ## V7 creative baseline lock (user-confirmed; episode scope)
 The user prefers V7's actual character/art direction and script over subsequent redesigns. Supersedes prior authorization to rewrite the script or broadly redesign character identity. Preserve V7 story order, speaker mapping, core dialogue, cast silhouette/proportions/wardrobe, existing scene identities, and academic structure. Add selective comedy, reaction, physical acting, camera, transitions and sound as seasoning; upgrade sparse environments, foreground, exteriors, lighting and material depth in place. Fix verified problems without inventing a new look. Reuse working audio for unchanged cues; only add/retake with appropriate provider authorization. Retain existing product/math accuracy and caption requirements; verify duration constraint against actual timeline rather than speeding speech.
+
+## Global voice policy (user-confirmed 2026-12-11)
+Apply MOTION/VOICE_POLICY.md: Vibi first for every voiced video. Preserve existing approved audio, verify voice ID/model and obtain cost approval before new synthesis; no unapproved fallback. ST-028 remains open pending actual verification.

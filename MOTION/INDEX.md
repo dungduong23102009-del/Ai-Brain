@@ -2,6 +2,7 @@
 Ai-Brain là thư viện tri thức đa phong cách video, không phải bộ hướng dẫn riêng của một phong cách. Không có phong cách mặc định toàn dự án. Danh mục bên dưới là các hồ sơ độc lập, không phải thứ tự ưu tiên.
 - [Quy trình chọn phong cách](STYLE_SELECTION.md) (bắt buộc trước sản xuất)
 - [Lỗi và quy tắc hồi quy toàn dự án](GLOBAL_REGRESSIONS.md)
+- [Voice policy — Vibi first](VOICE_POLICY.md) (mọi phong cách)
 - [Giao thức học](LEARNING_PROTOCOL.md)
 - [ChatGPT Project instructions](CHATGPT_PROJECT_INSTRUCTIONS.md)
 - [2D/3D stick figure (2.5D) — Rick Clips-inspired, style ID: stick-figure-2p5d](styles/stick-figure-2p5d/PROFILE.md): phong cách hoạt hình người que dạng card 2D trong thế giới 3D, educational shorts và tiểu phẩm tương thích. [Lỗi](styles/stick-figure-2p5d/REGRESSIONS.md) (ST-001–029) · [QA](styles/stick-figure-2p5d/QA.md) · [Nguồn](styles/stick-figure-2p5d/SOURCES.md).

@@ -92,3 +92,7 @@ User-confirmed GL-001: Ai-Brain is a multi-style video knowledge library, with n
 
 ## 2026-12-11 — draft 3D Cutaway Explainer style
 Registered independent explainer3d-cutaway profile, CE-001–010, QA, sources and skill entry point. Adapted user-supplied skill through static source/data/contact-sheet audit; source package has no general code license located, so no third-party code/assets redistributed. Local original offline plan validator passed nine structural cases. No current provider verification, paid API, rendered video, continuous playback, or aesthetic approval. Existing 2.5D and global selection rules unchanged.
+
+
+## 2026-12-11 — global Vibi-first voice policy
+User-confirmed Vibi as primary voice provider for all Motion video styles. Added VOICE_POLICY and GL-002; linked agent/project instructions, style template and both existing profiles/QA; updated Cutaway skill entry. Existing approved audio and ST-028 history preserved. Documentation only; no paid synthesis or provider test.
