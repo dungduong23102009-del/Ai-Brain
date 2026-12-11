@@ -96,3 +96,11 @@ Registered independent explainer3d-cutaway profile, CE-001–010, QA, sources an
 
 ## 2026-12-11 — global Vibi-first voice policy
 User-confirmed Vibi as primary voice provider for all Motion video styles. Added VOICE_POLICY and GL-002; linked agent/project instructions, style template and both existing profiles/QA; updated Cutaway skill entry. Existing approved audio and ST-028 history preserved. Documentation only; no paid synthesis or provider test.
+
+
+## 2026-12-11 — draft Roblox “In This Town…” style and Vietnamese adaptation
+- Registered independent `roblox-town-3d` style using the user-provided Animated Shorts Kit v3; existing `stick-figure-2p5d` and `explainer3d-cutaway` profiles remain separate.
+- Added PROFILE, SKILL entry, REGRESSIONS, QA and SOURCES. Style status remains draft; no Motion video render or aesthetic approval is claimed.
+- Recorded RBX-001 (ASCII-only Vietnamese token normalization) and RBX-002 (Roblox `SetAfter` actors are not fully covered by generic stage gates).
+- Source YouTube video and transcript were inaccessible in this review; profile provenance is limited to the uploaded ZIP.
+- No third-party code or media copied into Ai-Brain. Synthetic fixture test for the adapted timeline normalizer passed 17/17 Vietnamese syllable-token matches; real Vibi/Whisper audio and full-film QA remain open.
