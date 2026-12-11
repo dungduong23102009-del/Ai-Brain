@@ -84,3 +84,7 @@ Recorded an open ST-014/ST-015 recurrence for insufficient SFX/VFX in the user's
 
 ## 2026-12-10 — Effects coverage and editor research
 Expanded the open ST-014/ST-015 episode feedback into coverage across all 11 scene modules, with scene-based layer checks and comparable playback tests. Added public editor tutorials on Foley layering, audio bridges, match cuts and on-screen interaction. Private library links and assets were excluded. No new mix or render was tested.
+
+
+## 2026-12-11 — multi-style library and mandatory style selection
+User-confirmed GL-001: Ai-Brain is a multi-style video knowledge library, with no global default style. Added selection gate and global regression record, updated root/agent/project/index/learning/template docs. Require one style-selection question before production if unresolved; no repeated question for a confirmed style or an existing video continuation. Keep all existing style files and regression histories unchanged. Documentation change only; cross-agent behavioral regression tests pending.

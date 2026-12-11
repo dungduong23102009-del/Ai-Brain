@@ -1,6 +1,11 @@
-# Motion — danh mục tri thức
+# Motion — thư viện đa phong cách video
+Ai-Brain là thư viện tri thức đa phong cách video, không phải bộ hướng dẫn riêng của một phong cách. Không có phong cách mặc định toàn dự án. Danh mục bên dưới là các hồ sơ độc lập, không phải thứ tự ưu tiên.
+- [Quy trình chọn phong cách](STYLE_SELECTION.md) (bắt buộc trước sản xuất)
+- [Lỗi và quy tắc hồi quy toàn dự án](GLOBAL_REGRESSIONS.md)
 - [Giao thức học](LEARNING_PROTOCOL.md)
 - [ChatGPT Project instructions](CHATGPT_PROJECT_INSTRUCTIONS.md)
-- [2D/3D stick figure (2.5D)](styles/stick-figure-2p5d/PROFILE.md): phong cách hoạt hình người que dạng card 2D trong thế giới 3D, educational shorts và tiểu phẩm tương thích. [Lỗi](styles/stick-figure-2p5d/REGRESSIONS.md) (ST-001–029) · [QA](styles/stick-figure-2p5d/QA.md) · [Nguồn](styles/stick-figure-2p5d/SOURCES.md).
+- [2D/3D stick figure (2.5D) — Rick Clips-inspired, style ID: stick-figure-2p5d](styles/stick-figure-2p5d/PROFILE.md): phong cách hoạt hình người que dạng card 2D trong thế giới 3D, educational shorts và tiểu phẩm tương thích. [Lỗi](styles/stick-figure-2p5d/REGRESSIONS.md) (ST-001–029) · [QA](styles/stick-figure-2p5d/QA.md) · [Nguồn](styles/stick-figure-2p5d/SOURCES.md).
 - [Mẫu phong cách mới](templates/STYLE_TEMPLATE.md).
 Không áp dụng mặc định 2.5D cho các phong cách khác. Với phong cách mới chưa có hồ sơ, tạo hồ sơ draft và chỉ nâng thành quy tắc sau xác nhận/bằng chứng thích hợp.
+
+Mỗi style có hồ sơ và lịch sử riêng. Chỉ đăng ký style mới khi có nguồn đủ để lập hồ sơ; draft không đồng nghĩa đã kiểm thử hay được duyệt. Số lượng style có thể mở rộng không giới hạn theo nhu cầu; không lấy style đã dùng gần nhất làm mặc định cho video mới.
