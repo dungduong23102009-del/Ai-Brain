@@ -5,6 +5,7 @@ Ai-Brain là thư viện tri thức đa phong cách video, không phải bộ h�
 - [Giao thức học](LEARNING_PROTOCOL.md)
 - [ChatGPT Project instructions](CHATGPT_PROJECT_INSTRUCTIONS.md)
 - [2D/3D stick figure (2.5D) — Rick Clips-inspired, style ID: stick-figure-2p5d](styles/stick-figure-2p5d/PROFILE.md): phong cách hoạt hình người que dạng card 2D trong thế giới 3D, educational shorts và tiểu phẩm tương thích. [Lỗi](styles/stick-figure-2p5d/REGRESSIONS.md) (ST-001–029) · [QA](styles/stick-figure-2p5d/QA.md) · [Nguồn](styles/stick-figure-2p5d/SOURCES.md).
+- [3D Cutaway Explainer — Zack D Films-inspired, style ID: explainer3d-cutaway](styles/explainer3d-cutaway/PROFILE.md): giải thích 3D bán hiện thực bằng mặt cắt, AI/CGI/code hybrid; draft, chưa thử render. [Skill](styles/explainer3d-cutaway/SKILL.md) · [Lỗi](styles/explainer3d-cutaway/REGRESSIONS.md) (CE-001–010) · [QA](styles/explainer3d-cutaway/QA.md) · [Nguồn](styles/explainer3d-cutaway/SOURCES.md).
 - [Mẫu phong cách mới](templates/STYLE_TEMPLATE.md).
 Không áp dụng mặc định 2.5D cho các phong cách khác. Với phong cách mới chưa có hồ sơ, tạo hồ sơ draft và chỉ nâng thành quy tắc sau xác nhận/bằng chứng thích hợp.
 

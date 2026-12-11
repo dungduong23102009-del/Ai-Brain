@@ -88,3 +88,7 @@ Expanded the open ST-014/ST-015 episode feedback into coverage across all 11 sce
 
 ## 2026-12-11 — multi-style library and mandatory style selection
 User-confirmed GL-001: Ai-Brain is a multi-style video knowledge library, with no global default style. Added selection gate and global regression record, updated root/agent/project/index/learning/template docs. Require one style-selection question before production if unresolved; no repeated question for a confirmed style or an existing video continuation. Keep all existing style files and regression histories unchanged. Documentation change only; cross-agent behavioral regression tests pending.
+
+
+## 2026-12-11 — draft 3D Cutaway Explainer style
+Registered independent explainer3d-cutaway profile, CE-001–010, QA, sources and skill entry point. Adapted user-supplied skill through static source/data/contact-sheet audit; source package has no general code license located, so no third-party code/assets redistributed. Local original offline plan validator passed nine structural cases. No current provider verification, paid API, rendered video, continuous playback, or aesthetic approval. Existing 2.5D and global selection rules unchanged.
