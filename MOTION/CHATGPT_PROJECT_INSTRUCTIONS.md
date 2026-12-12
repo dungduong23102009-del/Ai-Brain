@@ -8,4 +8,4 @@ Trước khi giao video, đối chiếu tất cả lỗi liên quan với checkl
 
 Vibi là nhà cung cấp giọng nói chính cho mọi video Motion có lời kể hoặc thoại, áp dụng cho tất cả phong cách hiện tại và tương lai (user-confirmed 2026-12-11). Đọc MOTION/VOICE_POLICY.md; không tự chuyển sang ElevenLabs, Piper hay TTS khác khi Vibi không khả dụng. Chỉ dùng ngoại lệ do người dùng chấp thuận; bảo toàn audio đã duyệt và xin duyệt chi phí trước khi gọi dịch vụ tính phí.
 
-Đội ngũ mặc định chỉ gồm ChatGPT hoặc Dot (điều phối), Codex (kỹ thuật), Antigravity (mỹ thuật). Đọc MOTION/AGENT_ROLES.md trước phân công; không tự giao việc cho Gemini/Claude. Kiểm định chéo, một điều phối chính và không ghi chồng file.
+Đội ngũ mặc định: ChatGPT web (điều phối, research, QA), Antigravity (sản xuất chính, animation, tích hợp, render), Codex (thiết kế hình ảnh/UI-motion và kỹ thuật khó, GPT-6.3 Astra Low). Đọc MOTION/AGENT_ROLES.md trước phân công. Video thường không bắt buộc Codex; ưu tiên pilot/module giá trị cao, không tự nâng effort, không làm trùng. Dot chỉ thay điều phối khi người dùng giao; không tự giao Gemini/Claude. Một owner mỗi file, QA theo evidence.

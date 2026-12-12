@@ -118,3 +118,6 @@ User-confirmed team composition: ChatGPT or Dot, Codex, Antigravity only as defa
 - Added a global file/folder organization standard for the multi-style Motion workspace, including project scaffolding, naming/revision, asset provenance, render output, handoffs and safe migration.
 - Required agents to read the standard before Motion work and linked it from the index and ChatGPT Project instructions.
 - Local workspace inventory was documented with project indexes. Legacy version folders were not mass-moved or deleted because their path dependencies and approved status were not fully verified. Documentation/indexing only; no render or aesthetic QA claimed.
+
+## 2026-12-12 — quota-aware three-agent routing
+User-confirmed GPT-6.3 Astra Low for Codex, quota conservation and three agents (ChatGPT web, Antigravity, Codex). Reassigned standard production/integration/render to Antigravity, high-impact visual design and difficult engineering to Codex; ChatGPT web retains direction and QA. Added conditional routing, proposed task budgets, ownership, evidence and model-effort checks. Updated AGENT_ROLES, AGENTS and ChatGPT project instruction template. Prior roles preserved in Git history. No actual model setting changed, multi-agent run, quota measurement, or render/visual approval claimed.
