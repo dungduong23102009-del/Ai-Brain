@@ -30,3 +30,10 @@ Hard gates: LOGIC (collision), FLOOR (floor contact), CAMIN (camera inside geome
 - Technical pass và user aesthetic approval là hai trạng thái riêng. Không chứng nhận final nếu còn blocker/P0; báo mọi lỗi chưa xử lý.
 
 Lần thay tài liệu này chỉ xác minh cấu trúc/CRC gói và nguồn; chưa chạy npm, gates, proof hoặc render thực.
+
+
+## Q5 — thumbnail continuity (Ricks Clips)
+- Thumbnail phải được tạo từ frame/keyframe thực của chính video đang đăng, hoặc dùng frame đó làm image reference bắt buộc. Không tạo poster lịch sử/AI cinematic độc lập rồi gọi là đồng bộ style.
+- Giữ identity của character card 2D, outline, silhouette/tỉ lệ, costume/props, low-poly 3D toon set, hero object, palette, ánh sáng, vật liệu và perspective. Chỉ thay crop/framing/visual emphasis khi không làm sai nội dung. Không thêm nhân vật, đạo cụ, hiệu ứng hoặc bối cảnh không xuất hiện trong video; không biến nhân vật thành realistic 3D.
+- Nếu không có frame tham chiếu, ghi REFERENCE_FRAME_MISSING; yêu cầu người dùng cung cấp frame hoặc dùng frame trích xuất từ video khi công cụ truy cập được. Không tự tuyên bố khớp hình ảnh.
+- Test: đặt thumbnail cạnh frame gốc; kiểm identity/shape/environment/material/light/palette/hero object; kiểm legibility ở kích thước nhỏ và safe area; xác minh nội dung thumbnail thực sự có trong video. Đánh giá kỹ thuật tách biệt phê duyệt thẩm mỹ của người dùng.
