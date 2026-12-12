@@ -125,3 +125,9 @@ User-confirmed GPT-6.3 Astra Low for Codex, quota conservation and three agents 
 
 ## 2026-12-12 — replace Rick Clips 2.5D playbook with primary Animated Shorts Kit v4
 User explicitly rejected the previous SKILL/PROFILE/QA as not yielding acceptable video. Replaced all three documents, set supplied kit as mandatory primary engine/workflow for this style only, superseded prior selective adoption, updated index/source provenance and added open ST-030. Preserved all prior regression records, other styles and global Vibi/agent policies. Archive CRC passed; no distribution of third-party code/media without verified rights, no npm install, native gate run, video render or aesthetic approval claimed. Base revision 5e56ee6ccfb6ed3e8240f84a6e0d962cfae4d8a6.
+
+
+## 2026-12-12 — Ricks Clips thumbnail continuity research and regression
+- User-confirmed correction: prior Nano Banana thumbnail prompts drifted into generic AI/cinematic historical illustration and did not resemble the video's Ricks Clips 2.5D visual identity. Added ST-031 (open) and QA Q5: derive thumbnail from an actual video frame/keyframe, preserve 2D character cards + low-poly 3D toon world, props, lighting, palette and perspective; do not invent a separate visual universe.
+- Firecrawl research reviewed the Ricks Clips channel, “Why Perfect Railroads Don't Work” and “This Shape Saved Roller Coasters” listings, plus adjacent Zack D. Films channel metadata and official YouTube thumbnail guidance. Public listing metadata exposes per-video thumbnail assets and view/like counts but does not establish CTR or prove a fixed overlay template; no performance causation inferred. Official YouTube Help currently documents custom Short thumbnail upload in the Studio mobile app and recommends 2160×3840 for Shorts.
+- No new thumbnail generated or visually approved; actual video keyframe was not available in this turn. Commit records documentation-only learning.
