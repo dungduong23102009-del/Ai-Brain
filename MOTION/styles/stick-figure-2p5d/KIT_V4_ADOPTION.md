@@ -1,3 +1,6 @@
+# SUPERSEDED — historical adoption record
+Từ 2026-12-12, phương án tích hợp chọn lọc bên dưới không còn hiệu lực sản xuất cho stick-figure-2p5d. Dùng SKILL.md, PROFILE.md, QA.md mới và kit thật làm nguồn chính. Giữ nội dung bên dưới chỉ để truy vết, không dùng làm hướng dẫn hiện hành.
+
 # Animated Shorts Kit v4 — transfer record (Rick Clips 2.5D)
 Date 2026-12-11. Style stick-figure-2p5d. Status: knowledge integration / pilot, not engine installation or production approval. Base brain revision 6627d5639550db159d4b77c9ca855e79729dfd70. User specifically requested upgrade from supplied skill and Antigravity result.
 

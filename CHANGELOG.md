@@ -121,3 +121,7 @@ User-confirmed team composition: ChatGPT or Dot, Codex, Antigravity only as defa
 
 ## 2026-12-12 — quota-aware three-agent routing
 User-confirmed GPT-6.3 Astra Low for Codex, quota conservation and three agents (ChatGPT web, Antigravity, Codex). Reassigned standard production/integration/render to Antigravity, high-impact visual design and difficult engineering to Codex; ChatGPT web retains direction and QA. Added conditional routing, proposed task budgets, ownership, evidence and model-effort checks. Updated AGENT_ROLES, AGENTS and ChatGPT project instruction template. Prior roles preserved in Git history. No actual model setting changed, multi-agent run, quota measurement, or render/visual approval claimed.
+
+
+## 2026-12-12 — replace Rick Clips 2.5D playbook with primary Animated Shorts Kit v4
+User explicitly rejected the previous SKILL/PROFILE/QA as not yielding acceptable video. Replaced all three documents, set supplied kit as mandatory primary engine/workflow for this style only, superseded prior selective adoption, updated index/source provenance and added open ST-030. Preserved all prior regression records, other styles and global Vibi/agent policies. Archive CRC passed; no distribution of third-party code/media without verified rights, no npm install, native gate run, video render or aesthetic approval claimed. Base revision 5e56ee6ccfb6ed3e8240f84a6e0d962cfae4d8a6.
