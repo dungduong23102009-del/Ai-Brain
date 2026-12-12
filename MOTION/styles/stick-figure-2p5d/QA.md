@@ -37,3 +37,12 @@ Lần thay tài liệu này chỉ xác minh cấu trúc/CRC gói và nguồn; ch
 - Giữ identity của character card 2D, outline, silhouette/tỉ lệ, costume/props, low-poly 3D toon set, hero object, palette, ánh sáng, vật liệu và perspective. Chỉ thay crop/framing/visual emphasis khi không làm sai nội dung. Không thêm nhân vật, đạo cụ, hiệu ứng hoặc bối cảnh không xuất hiện trong video; không biến nhân vật thành realistic 3D.
 - Nếu không có frame tham chiếu, ghi REFERENCE_FRAME_MISSING; yêu cầu người dùng cung cấp frame hoặc dùng frame trích xuất từ video khi công cụ truy cập được. Không tự tuyên bố khớp hình ảnh.
 - Test: đặt thumbnail cạnh frame gốc; kiểm identity/shape/environment/material/light/palette/hero object; kiểm legibility ở kích thước nhỏ và safe area; xác minh nội dung thumbnail thực sự có trong video. Đánh giá kỹ thuật tách biệt phê duyệt thẩm mỹ của người dùng.
+
+## Q6 — historical-scene addendum (when applicable)
+- Fact sheet: verify names, roles, dates and outcomes against authoritative sources. Label Gregorian and lunar dates explicitly; never mix calendar conventions.
+- Character identity: use sourced period references for costume, headwear, insignia and silhouette; distinguish factions/ranks without inventing unsupported details. Preserve the selected style's character-card language.
+- Geography and scale: use location-specific terrain, waterways and landmarks; represent the documented scale with purposeful formations and background population rather than empty generic scenery or random crowds.
+- Physical continuity: every moving vessel/vehicle must have a visible and coherent operator/propulsion cue; props must remain attached to their actors/receivers; no unintended intersections between hulls, terrain and set dressing.
+- Mechanism readability: if the explanation depends on a changing natural condition (e.g. water level), show the change against stable landmarks. A narration line alone is not visual proof.
+- Outcome and ending: the final visual beat must match the verified historical outcome and resolve the opening question; do not imply an outcome that contradicts the fact sheet.
+- Evidence: inspect wide and close shots, native-frame contacts around movement/interaction, captions against the locked script, and the final encoded export. Mark audio/source-engine checks unknown when they were not performed.
