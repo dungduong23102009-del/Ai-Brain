@@ -174,3 +174,6 @@ User explicitly rejected the previous SKILL/PROFILE/QA as not yielding acceptabl
 
 ## 2026-12-13 — ensemble comedy audio revision feedback
 - Logged user-requested pronunciation override, narrator and music replacement, separate solo/group laughter retakes and audible supporting-character dialogue under existing ST-008/ST-016/ST-028/ST-015/ST-033. Require distinct display/TTS text, speaker-to-export verification, audition and credit tracking. Scope is the current episode; no private dialogue or names stored. No corrected audio or video verified.
+
+## 2026-12-13 — contact and comedy repair
+- Appended anonymized observations to ST-025 / ST-002 / ST-015 / ST-005 / ST-033. Separate user-approved story changes from missing dialogue. No new IDs or closures.
