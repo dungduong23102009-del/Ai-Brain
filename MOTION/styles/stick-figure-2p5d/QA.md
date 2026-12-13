@@ -46,3 +46,10 @@ Lần thay tài liệu này chỉ xác minh cấu trúc/CRC gói và nguồn; ch
 - Mechanism readability: if the explanation depends on a changing natural condition (e.g. water level), show the change against stable landmarks. A narration line alone is not visual proof.
 - Outcome and ending: the final visual beat must match the verified historical outcome and resolve the opening question; do not imply an outcome that contradicts the fact sheet.
 - Evidence: inspect wide and close shots, native-frame contacts around movement/interaction, captions against the locked script, and the final encoded export. Mark audio/source-engine checks unknown when they were not performed.
+
+
+## Q7 — comedy engine, climax and payoff
+- Với video hài, viết rõ comic engine trong một câu và khóa chuỗi nhân quả: setup → tín hiệu/hiểu lầm → phản ứng bị khai thác → escalation → payoff. Mỗi beat phải làm tình huống thay đổi; không chỉ tăng số lần nhân vật cười, chỉ tay hoặc nhìn nhau.
+- Cao trào phải có bằng chứng hình ảnh cho logic của trò đùa. Một cú lật không được dựa vào bố cục/ngón chỉ/hướng nhìn ngẫu nhiên nếu không có setup, động cơ và kết quả dễ đọc. Payoff phải trả lời hook và khiến chi tiết trước đó có ý nghĩa mới.
+- Thực hiện cold-read: người đọc không được giải thích trước; hỏi họ điều gì gây ra phản ứng, ai khai thác nó và vì sao kết thúc buồn cười. Thực hiện animatic/mute test cho hành động chính, sau đó xem ở tốc độ thật có thoại và âm thanh để kiểm timing, pause và reaction. Nếu người xem chỉ nhận ra hình ảnh lạ mà không diễn đạt được trò đùa, sửa script/shotbook trước khi render.
+- Phân biệt technical QA với thẩm mỹ: chỉ đóng lỗi sau khi có bằng chứng thử kịch bản/animatic và phản hồi người xem; chưa có thử nghiệm thì giữ open.
