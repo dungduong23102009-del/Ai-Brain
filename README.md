@@ -1,79 +1,77 @@
 # Ai-Brain · Motion Shorts
 
-**Biến một câu hỏi thành Short có mở đầu muốn xem tiếp, câu chốt đáng xem và storyboard đủ rõ để dựng.**
+**Turn a topic into a Short you can actually storyboard, test, and produce.**
 
-Ai-Brain là bộ skill mã nguồn mở cho Codex và Antigravity. Thay vì yêu cầu agent “làm một video hay” rồi đợi cả bản render, bạn nhận **3 cách mở để chọn, timeline từng cảnh và một đoạn thử đúng chỗ khó**. Thấy vấn đề ở cảnh thử thì sửa cảnh đó trước, không phải làm lại cả phim.
+Ai-Brain is an open-source Agent Skill library for short-form video. Give it a topic, a script, or a rough cut. Get three opening ideas to compare, a timed shot plan, and a clear test for the hardest shot before you commit to a full render.
 
-[**Xem đầu ra mẫu**](#ví-dụ-vì-sao-băng-nổi) · [**Cài trong 2 bước**](#cài-trong-2-bước) · [Mở SKILL.md](skills/motion-shorts/SKILL.md) · [Giấy phép MIT](LICENSE)
+[See a worked example](#worked-example-why-does-ice-float) · [Quickstart](#quickstart) · [Read the skill](skills/motion-shorts/SKILL.md) · [Tiếng Việt](README.vi.md) · [MIT license](LICENSE)
 
-## Ví dụ: Vì sao băng nổi?
+## Worked example: Why does ice float?
 
-> **Bạn nhập:** “Làm kế hoạch Short dọc 35 giây giải thích vì sao băng nổi. Cho 3 hook, chưa chốt phong cách và chưa render.”
+**The brief:** Explain why ice floats in a 35-second vertical Short. Draft the plan before choosing a visual style or rendering.
 
-**Một hook đáng thử:** mở ngang mặt ly. Viên bi chìm, viên nước đá nổi ngay bên cạnh. Người xem thấy hai kết quả trái ngược trước khi nghe lời giải thích.
+**The opening:** Two objects hit the water. The marble sinks; the ice cube stays at the surface. The viewer sees the question before the narrator asks it.
 
-![Ba khung storyboard: bi chìm bên cạnh băng nổi; mạng tinh thể băng có nhiều khoảng trống hơn; trở lại mặt ly để chốt lý do băng nổi.](docs/media/ice-storyboard.svg)
+![Three storyboard panels: a marble sinks beside floating ice, an open crystal lattice appears, and the final shot returns to the glass.](docs/media/ice-storyboard.svg)
 
-*Minh họa storyboard, không phải ảnh trích từ video đã render.*
+*Storyboard illustration, not frames from a rendered video.*
 
-- **00:00–00:03.5 · Mở:** giữ hai vật trong cùng một khung để sự khác nhau tự đặt câu hỏi.
-- **00:03.5–00:10.5 · Dẫn:** cho thấy cùng một lượng nước trước và sau khi đông.
-- **00:10.5–00:23.5 · Giải thích:** cho hình thấy phân tử xếp thưa hơn. Giữ máy đủ lâu để đọc ý “cùng khối lượng, thể tích lớn hơn”.
-- **00:23.5–00:35 · Chốt:** trở lại ly ban đầu. Băng có khối lượng riêng thấp hơn nước lỏng, nên nổi.
+- **0:00–0:03.5 · Hook.** Keep both objects in the same frame so the contrast is immediate.
+- **0:03.5–0:10.5 · Set up the comparison.** Show the same amount of water before and after freezing.
+- **0:10.5–0:23.5 · Show the mechanism.** Move in on the more open arrangement of molecules. Hold the frame for “same mass, more volume.”
+- **0:23.5–0:35 · Pay off the opening.** Return to the glass: ice is less dense than liquid water, so it floats.
 
-[Đọc bản mẫu có lời kể, camera và SFX](skills/motion-shorts/references/example-plan.json) · [Xem cách chọn hook và cảnh thử](skills/motion-shorts/references/playbook.md)
+[Inspect the timed shot plan](skills/motion-shorts/references/example-plan.json) or [read the production playbook](skills/motion-shorts/references/playbook.md). These reference files are currently in Vietnamese.
 
-## Bạn nhận được gì?
+## What you get
 
-1. **Hook để so sánh, không chỉ một câu giật tít.** Mỗi phương án cho biết khung hình đầu tiên, lời đầu và câu hỏi người xem muốn được trả lời.
-2. **Kịch bản và storyboard có thể bàn giao.** Mỗi cảnh chỉ rõ mốc, hành động cần thấy, góc máy, lời kể, caption và điểm đặt âm thanh phù hợp. Người viết và người dựng cùng nhìn một timeline.
-3. **Một bài thử thay vì render đi render lại.** Chọn cảnh có rủi ro thật: tay nắm tay lái khi xe nghiêng, hoặc góc nhìn chỉ nên thấy màn hình từ phía người cầm. Kiểm hình ở tốc độ thật rồi mới ráp tiếp.
-4. **Kiểm timeline trước khi dựng.** Script Python đi kèm bắt lỗi mốc chồng nhau, mốc bị hở, trùng ID và thiếu đoạn chốt. Script không chấm hình đẹp, nội dung chính xác hay audio đã nghe.
-5. **Tích lũy lỗi để tập sau không lặp.** Sổ lỗi chia theo phong cách. Khi có dữ liệu từ YouTube Studio, dùng tỷ lệ người chọn xem và thời lượng xem để chọn một thay đổi cho tập tiếp theo, không để suy ra công thức viral.
+- **Hooks you can compare.** Each option names the opening image, the first line, and the question it gives viewers a reason to keep watching.
+- **A storyboard someone else can build.** Each shot specifies what changes on screen, where the camera goes, what the viewer hears or reads, and how to check the result.
+- **A smaller, more useful test render.** Test the difficult moment first: a rider's hands staying on the handlebars as the bike leans, or a private phone screen appearing only from the right point of view.
+- **Checks that catch preventable mistakes.** The included Python checker flags timeline gaps, overlaps, duplicate shot IDs, and missing payoff beats. The Motion library records recurring problems by style so the next video can test for them early.
 
-## Cài trong 2 bước
+After publishing, use actual YouTube Studio data to decide what to change next. Compare similar Shorts on the same channel, then test one change, such as a different opening image. The skill helps you run the experiment; it cannot guarantee reach.
 
-1. Sao chép **cả thư mục** [`skills/motion-shorts`](skills/motion-shorts/) vào `.agents/skills/` của workspace. Giữ cả `references/` và `scripts/`.
-2. Gọi **`$motion-shorts`** trong Codex hoặc **`/motion-shorts`** trong Antigravity App. Nếu chưa nhận skill, chỉ agent tới file [SKILL.md](skills/motion-shorts/SKILL.md). [Hướng dẫn theo trình khách](docs/USING_SKILLS.md).
+## Quickstart
 
-**Prompt thử có thể sao chép:**
+1. Copy the whole [`skills/motion-shorts/`](skills/motion-shorts/) directory into your workspace's `.agents/skills/` folder. Keep `references/` and `scripts/` with `SKILL.md`.
+2. Invoke **`$motion-shorts`** in Codex or **`/motion-shorts`** in the Antigravity app. If your client does not discover skills, point it to [`SKILL.md`](skills/motion-shorts/SKILL.md). The [setup guide](docs/USING_SKILLS.md) has more detail in Vietnamese.
+
+**Copy this prompt to try it without rendering:**
 
 ```text
-Dùng motion-shorts lập kế hoạch Short 9:16, 35 giây:
-“Vì sao băng nổi?”
+Use motion-shorts to plan a 35-second vertical Short:
+“Why does ice float?”
 
-Đề xuất 3 hình mở và lời mở. Chọn cách rõ nhất khi tắt tiếng.
-Viết lời kể, storyboard từng cảnh, camera, caption và SFX.
-Chỉ ra cảnh khó nhất nên thử trước và tiêu chí để biết cảnh đó đạt.
-Tôi chưa chọn phong cách. Chỉ lập kế hoạch, không render hay gọi dịch vụ.
+Give me three openings. Pick the one that reads best without sound.
+Write the narration and a timed storyboard with camera notes, captions,
+and sound cues. Identify the hardest shot to test and what a pass looks like.
+Visual style is not decided. Plan only: do not render or call paid services.
+Respond in English.
 ```
 
-Muốn kiểm timeline mẫu bằng Python 3.10+? Chạy từ gốc kho:
+**Validate the included example** from the repository root with Python 3.10+:
 
 ```bash
 python skills/motion-shorts/scripts/check_timeline.py skills/motion-shorts/references/example-plan.json
 ```
 
-## Khi nào dùng từng phần?
+Expected: four shots covering 35,000 ms. This checks timeline structure, not the science, edit quality, or audio.
 
-- **Có đề tài nhưng chưa có kịch bản:** dùng [`motion-shorts`](skills/motion-shorts/SKILL.md) để chọn cách mở và xây toàn bộ kế hoạch.
-- **Đã có script, chỉ cần giao việc hoặc rà yêu cầu:** dùng [`motion-brief`](skills/motion-brief/SKILL.md) để khóa giọng, tài sản, phiên bản và tiêu chí kiểm.
-- **Cần sửa một bản đang dựng:** tra [danh mục và sổ lỗi Motion](MOTION/INDEX.md) để biết lỗi thuộc style nào, rồi thử đúng cảnh đó.
+## Choose the right starting point
 
-**Ba hồ sơ phong cách, không có style mặc định:**
+- [**Motion Shorts**](skills/motion-shorts/SKILL.md) for a new Short, from the opening beat to a production and review plan.
+- [**Motion Brief**](skills/motion-brief/SKILL.md) when you already have the idea or script and need to define the scope, locked assets, revision, and acceptance checks.
+- [**Motion Style Library**](MOTION/INDEX.md) when you already have a style and need its production guidance or known failure cases.
 
-- [`stick-figure-2p5d`](MOTION/styles/stick-figure-2p5d/PROFILE.md): nhân vật 2D, thế giới 3D. Quy trình sản xuất Motion dùng Animated Shorts Kit v4 riêng.
-- [`explainer3d-cutaway`](MOTION/styles/explainer3d-cutaway/PROFILE.md): mặt cắt 3D để giải thích cơ chế bên trong. Hồ sơ nháp.
-- [`roblox-town-3d`](MOTION/styles/roblox-town-3d/PROFILE.md): truyện ngắn về một quy luật kỳ lạ trong thị trấn. Hồ sơ nháp.
+There is no default visual style. [2.5D stick figures](MOTION/styles/stick-figure-2p5d/PROFILE.md) use Animated Shorts Kit v4 separately in the Motion pipeline. [3D cutaway](MOTION/styles/explainer3d-cutaway/PROFILE.md) and [Roblox-style story shorts](MOTION/styles/roblox-town-3d/PROFILE.md) are draft profiles, not bundled production engines.
 
-## Miễn phí đến đâu? Có xuất video ngay không?
+## What is free, and what is not included?
 
-**Miễn phí:** mã, skill, tài liệu gốc và script kiểm timeline theo [MIT](LICENSE). Chế độ lập kế hoạch không cần API key riêng; ứng dụng AI bạn dùng vẫn có thể tính quota.
+**The original skills, documentation, and timeline checker are free to use and modify under MIT.** Planning does not require a separate API key, although your AI client may have its own quotas. Rendering requires a compatible engine and assets you have permission to use. Voices, music, sound effects, and third-party engines are not included. [See third-party rights](docs/THIRD_PARTY.md).
 
-**Để có MP4:** cần môi trường dựng, engine và tài sản bạn có quyền dùng. Kho không phân phối engine, giọng, nhạc hay tài sản bên thứ ba. Khi chưa có môi trường phù hợp, skill giao gói kế hoạch và nói rõ chưa render. Không tự gọi dịch vụ trả phí, đăng video hay hứa lượt xem. [Chi tiết quyền bên thứ ba](docs/THIRD_PARTY.md).
+Repository checks cover documentation links, the style inventory, and the example timeline. The example is a plan, not a finished MP4. Ai-Brain does not publish or call paid services on its own.
 
-**Đã kiểm thử:** cấu trúc hai skill, liên kết tài liệu và timeline mẫu 35 giây. Ví dụ trên chưa được render thành video.
+## Contributing
 
-## Đóng góp
-
-Một lỗi có clip/timestamp và cách thử lại giúp ích hơn một góp ý chung. Xem [cách đóng góp](CONTRIBUTING.md), [quy tắc cho agent](AGENTS.md) và [lịch sử thay đổi](CHANGELOG.md). Không đưa tài sản riêng hoặc thông tin nhạy cảm vào issue, PR hay commit công khai.
+A concrete failure with a timestamp, expected behavior, and a way to reproduce it is more useful than a broad style note. Start with the [contribution guide](CONTRIBUTING.md), [agent instructions](AGENTS.md), or [changelog](CHANGELOG.md). Keep private scripts, credentials, and unlicensed assets out of the public repository.
