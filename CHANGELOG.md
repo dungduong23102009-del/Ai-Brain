@@ -142,3 +142,9 @@ User explicitly rejected the previous SKILL/PROFILE/QA as not yielding acceptabl
 - User approved a targeted correction for the small boat shot. The supplied crop shows three oar-like elements on the camera-facing side and one visible crew member. Record this as a visible-side count only; do not infer the total number of oars on the far side.
 - Acceptance: every visible oar has a clearly staged operator, grip and pivot; otherwise reduce the oar count to match the crew. No oars under the hull, no self-propelled empty boat, and no change to locked dialogue, surrounding shots or the approved 2.5D kit style.
 - Execution status: prompt approved; Antigravity handoff/render not executed because the registered Desktop Commander device is offline. Do not mark the episode fixed.
+
+
+## 2026-12-13 — comedy climax clarity and payoff regression
+- User-confirmed feedback: the climax in a proposed Ricks Clips 2.5D short felt weak and its visual twist did not clearly communicate why it was funny. Added ST-033 (open) and QA Q7.
+- Prevention: require a single legible comic engine, causal escalation and a visual payoff that resolves the hook; reject arbitrary reaction tableaux without setup. Add cold-read, animatic/mute and real-time timing checks before production.
+- A replacement story direction using a character's involuntary facial reaction as an information signal was proposed. No audience test, animatic, render or aesthetic approval has been performed; episode-specific names and dialogue were not stored.
