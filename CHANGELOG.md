@@ -165,3 +165,8 @@ User explicitly rejected the previous SKILL/PROFILE/QA as not yielding acceptabl
 - User added episode-specific character directions: one friend sings and jokes about letting the game auto-play the final remaining card; one frequently checks a mirror and adjusts hair; one conceals many cards but is caught most often; the petite female friend has a very loud laugh; the narrator sits beside the singer. Names and exact private dialogue were excluded from the public knowledge base.
 - Extended ST-033 and QA Q3/Q7 to require a locked seat map, readable game auto-play state, original non-copyrighted singing, distinct female/group laughter SFX and role-matched audio. The “AI” line is treated as character banter, not a factual claim about the game engine.
 - Firecrawl research found relevant Mixkit female laughter, crowd laughter and comedy music catalogues; no individual audio asset has been auditioned, downloaded, mixed or rendered in this update.
+
+
+## 2026-12-13 — ensemble comedy V01 visual audit
+- Recorded user-confirmed sightline issue and sampled-export evidence under ST-033/ST-025/ST-002: secret-screen reveal lacks causal staging; inconsistent hand design in insert, unclear phone transfer/contact, stiff seated poses and insufficient action evidence for work/grooming.
+- Require native-frame contact checks, consistent sightlines, prop grip/release and mute story proof. Export decode and loudness measured; no source-engine gates or corrected render verified. No private names, script, media or paths stored.
