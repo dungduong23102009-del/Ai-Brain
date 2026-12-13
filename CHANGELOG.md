@@ -159,3 +159,9 @@ User explicitly rejected the previous SKILL/PROFILE/QA as not yielding acceptabl
 ## 2026-12-13 — character-specific laughter SFX direction
 - User specified that laughter should use suitable sound effects from the project's SFX library: a female laugh SFX for the petite female character with a very loud laugh, distinct individual reactions where useful, and a separate group-laughter SFX for the whole table. Vibi remains for dialogue/narration; do not synthesize laughter or use a male laugh for the female character.
 - Added an open episode-specific recurrence under ST-015/ST-033 and an audio QA gate covering asset audition, cue timing, dialogue ducking and provenance. No SFX assets have yet been auditioned, mixed or rendered.
+
+
+## 2026-12-13 — recurring character gags and final-card auto-play
+- User added episode-specific character directions: one friend sings and jokes about letting the game auto-play the final remaining card; one frequently checks a mirror and adjusts hair; one conceals many cards but is caught most often; the petite female friend has a very loud laugh; the narrator sits beside the singer. Names and exact private dialogue were excluded from the public knowledge base.
+- Extended ST-033 and QA Q3/Q7 to require a locked seat map, readable game auto-play state, original non-copyrighted singing, distinct female/group laughter SFX and role-matched audio. The “AI” line is treated as character banter, not a factual claim about the game engine.
+- Firecrawl research found relevant Mixkit female laughter, crowd laughter and comedy music catalogues; no individual audio asset has been auditioned, downloaded, mixed or rendered in this update.
