@@ -21,6 +21,9 @@ Hard gates: LOGIC (collision), FLOOR (floor contact), CAMIN (camera inside geome
 - Xem proof tốc độ thật, ghi evidence và duyệt trước mở rộng nếu chưa được phép full.
 
 ## Q3 — ngôn ngữ, voice, audio
+
+- Comedy laugh-SFX gate: map individual laugh cues by character and a separate group-laugh cue; use only auditioned files from the project's actual SFX library when requested. Respect character-specific voice/gender direction (e.g. female laugh SFX for a female character); do not substitute male/group samples for a solo female laugh, do not synthesize or download replacement laughs without approval. Keep Vibi for locked dialogue/narration, not as an automatic replacement for requested laugh SFX.
+- Maintain a laugh cue sheet with asset filename/path, source/provenance, duration, trim, gain, pan and cue in/out. Time laughs after the triggering action, stagger individual reactions before group laughter, avoid obvious repeated loops, duck music, preserve dialogue intelligibility and punchline silence; audition isolated assets and final encoded mix at real speed.
 - Vibi provenance và voice mapping; không đổi thoại/speaker đã khóa. Final processed voice + Whisper language vi; timeline.py vi chỉ là draft. Kiểm từng unmatched/ambiguous token, repeated words, shot markers, số, đơn vị, acronym/code-switch, âm tiết có dấu; caption đúng script duyệt, theo cụm nghĩa và đúng timestamp. Font đầy đủ glyph và đọc được ở cỡ cuối. Retake cập nhật timeline/caption/lip sync.
 - Nghe mẫu và final mix; SFX đúng vật liệu và onset hành động, không chói/lấn voice; nhạc có quyền. Đo loudness và true peak trên encode cuối, báo số thực, không áp gain cũ tự động.
 
