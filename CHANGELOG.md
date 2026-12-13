@@ -182,3 +182,7 @@ User explicitly rejected the previous SKILL/PROFILE/QA as not yielding acceptabl
 ## 2026-12-13 — V02 user review: privacy staging, seated rig and comedy payoff
 - User rejected the V02 visual result: private phone UI remains audience-facing, seated character cards still read as attached to/intersecting stools, and comedy remains weak. Sampled frames support these observations; native collision hard-gates reported zero but did not cover the perceptual sprite/seat issue.
 - Added a recurrence to ST-002/ST-025/ST-015/ST-033 and mandatory QA Q8. Required a genuine seated pose with connected limbs and seat support, private phone UI restricted to motivated narrator POV, and restoration of the original split-table ceiling-look payoff. No private character names, dialogue or local paths recorded. No V03 render verified.
+
+## 2026-12-13 — Làm rõ cách dùng và bảo trì kho
+- Thêm lối vào cho người đọc, hướng dẫn đóng góp, mẫu pull request và kiểm tra nhanh cấu trúc tài liệu.
+- Thêm skill `motion-brief` với ví dụ tổng hợp, không chạy sản xuất. Không đổi quy tắc Motion, các entry point hoặc lịch sử lỗi.
