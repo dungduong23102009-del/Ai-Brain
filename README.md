@@ -1,33 +1,42 @@
-# Ai-Brain
+# Ai-Brain · Motion Shorts
 
-**Thư viện tri thức có phiên bản cho đội làm video Motion.** Ai-Brain giúp ChatGPT, Antigravity và Codex đọc cùng một bộ quy tắc, bàn giao đúng phiên bản và tránh lặp lại lỗi giữa các video. Đây không phải model, phần mềm dựng phim hay bộ asset.
+**Skill mã nguồn mở giúp biến một chủ đề thành video Shorts có hook rõ, storyboard quay được và tiêu chí kiểm trước khi render.** Dùng với Codex, Antigravity hoặc agent hỗ trợ chuẩn Agent Skills.
 
-[Đọc quy tắc cho agent](AGENTS.md) · [Danh mục Motion](MOTION/INDEX.md) · [Skill lập brief](skills/motion-brief/SKILL.md) · [Đóng góp](CONTRIBUTING.md) · [Lịch sử](CHANGELOG.md)
+[Thử Motion Shorts](#thử-ngay-không-cần-api-key) · [Cài skill](docs/USING_SKILLS.md) · [Xem ví dụ](skills/motion-shorts/references/example-plan.json) · [Danh mục phong cách](MOTION/INDEX.md) · [Giấy phép MIT](LICENSE)
 
-## Bắt đầu trong 3 bước
+## Vì sao dùng Ai-Brain?
 
-1. **Đọc quy tắc chung.** Nếu dùng ChatGPT Project, tham khảo [cách thiết lập](MOTION/CHATGPT_PROJECT_INSTRUCTIONS.md). Nếu làm việc với checkout Git, mở [AGENTS.md](AGENTS.md) và ghi lại SHA đang dùng.
-2. **Chọn đúng hồ sơ.** Tra [danh mục Motion](MOTION/INDEX.md). Khi làm video mới mà chưa chốt phong cách, đưa các lựa chọn để người dùng quyết định; không mặc định lấy style của video trước.
-3. **Chốt brief và cách kiểm.** Dùng [mẫu bàn giao](skills/motion-brief/references/brief-template.md). Ghi tài sản khóa, bằng chứng kiểm tra và những mục chưa xác minh trước khi bàn giao.
+- **Biết sửa gì trước khi render cả phim.** So sánh vài hook bằng hình ảnh, chọn cảnh khó để dựng thử, rồi mới mở rộng.
+- **Từ ý tưởng ra tài liệu giao việc.** Mỗi cảnh có mốc, hành động, camera, thoại/caption, SFX và đích kiểm. Agent thiết kế và agent dựng có thể dùng cùng brief và revision thay vì đoán lại yêu cầu.
+- **Đỡ lặp lại lỗi giữa các tập.** Hồ sơ Motion lưu lỗi thường gặp theo từng phong cách, như tay không chạm đạo cụ hoặc điện thoại quay mặt sai người xem. Lỗi QA kỹ thuật và đánh giá thẩm mỹ được tách riêng.
+- **Tinh chỉnh bằng số liệu thật.** Sau khi video đã đăng và có số liệu hợp lệ, dùng tỷ lệ người chọn xem và thời lượng xem để quyết định lần thử tiếp theo. Không hứa video viral, không tự đăng.
 
-## Danh mục phong cách
+## Thử ngay, không cần API key
 
-| ID | Mục đích | Tình trạng tài liệu |
-| --- | --- | --- |
-| [`stick-figure-2p5d`](MOTION/styles/stick-figure-2p5d/PROFILE.md) | Người que 2D trong bối cảnh 3D, mở bằng hành động, chú trọng camera và tiếp xúc vật thể | Animated Shorts Kit v4 là quy trình chính; xem bằng chứng từng bản trong hồ sơ |
-| [`explainer3d-cutaway`](MOTION/styles/explainer3d-cutaway/PROFILE.md) | Giải thích cơ chế bằng mặt cắt 3D | Hồ sơ nháp |
-| [`roblox-town-3d`](MOTION/styles/roblox-town-3d/PROFILE.md) | Shorts kể chuyện về một quy luật lạ trong thị trấn Roblox | Hồ sơ nháp |
+1. Sao chép cả thư mục [`skills/motion-shorts`](skills/motion-shorts/) vào `.agents/skills/` của workspace ([hướng dẫn theo công cụ](docs/USING_SKILLS.md)).
+2. Trong Codex dùng `$motion-shorts`; trong Antigravity App dùng `/motion-shorts`. Hoặc chỉ agent tới [SKILL.md](skills/motion-shorts/SKILL.md).
+3. Thử một yêu cầu chỉ lập kế hoạch:
 
-`MOTION/styles/` là kho hồ sơ sản xuất, không phải tất cả đều là gói cài độc lập. `skills/` chứa các skill tách riêng để chạy tác vụ cụ thể.
+> Dùng motion-shorts lập kế hoạch Short dọc 35 giây: Vì sao băng nổi? Cho 3 hook, chọn 1 theo độ rõ hình ảnh, rồi viết lời kể và storyboard có mốc, camera, SFX và cách kiểm. Tôi chưa chọn style. Chưa render, không gọi dịch vụ.
 
-## Thử skill Motion Brief
+Khi chưa chốt phong cách, skill chỉ lập bản nháp trung tính và đưa lựa chọn. Khi sản xuất thật, chọn phong cách, kiểm quyền tài sản, thử một cảnh đại diện trước rồi dùng **engine bạn có quyền dùng**. Không có engine thì skill giao gói kế hoạch và ghi rõ chưa render, không giả vờ đã xuất MP4.
 
-[Motion Brief](skills/motion-brief/SKILL.md) chỉ lập hồ sơ chuẩn bị: mục tiêu, phong cách, revision, tài sản khóa và tiêu chí QA. Skill không cần API key, không dựng video và không thay thế bộ quy tắc Motion.
+## Chọn đúng công cụ
 
-> Dùng motion-brief để lên brief cho Short 45 giây giải thích vì sao băng nổi. Tôi chưa chọn phong cách. Chỉ lập kế hoạch, không render hay gọi dịch vụ.
+| Công cụ | Dùng khi cần |
+| --- | --- |
+| [`motion-shorts`](skills/motion-shorts/SKILL.md) | Từ đề tài đến hook, kịch bản, storyboard, thử cảnh, render nếu đã có môi trường, và kiểm bản giao |
+| [`motion-brief`](skills/motion-brief/SKILL.md) | Chỉ chốt brief, revision, tài sản khóa và tiêu chí QA |
+| [Kho tri thức Motion](MOTION/INDEX.md) | Chọn style và đọc quy trình chuyên biệt; không phải gói cài engine |
 
-Xem [cách dùng trong Codex và Antigravity](docs/USING_SKILLS.md) và [ví dụ brief chưa chốt style](skills/motion-brief/references/brief-template.md).
+| Phong cách | Dùng cho |
+| --- | --- |
+| [`stick-figure-2p5d`](MOTION/styles/stick-figure-2p5d/PROFILE.md) | Người que 2D trong bối cảnh 3D, ưu tiên camera và tiếp xúc vật thể. Sản xuất Motion theo style này cần Animated Shorts Kit v4 riêng. |
+| [`explainer3d-cutaway`](MOTION/styles/explainer3d-cutaway/PROFILE.md) | Giải thích cơ chế bằng mặt cắt 3D. Hồ sơ nháp. |
+| [`roblox-town-3d`](MOTION/styles/roblox-town-3d/PROFILE.md) | Short kể chuyện về quy luật lạ trong một thị trấn. Hồ sơ nháp. |
 
-## Bảo trì và quyền sử dụng
+## Miễn phí đến đâu?
 
-Xem [quy trình đóng góp](CONTRIBUTING.md) để ghi nguồn, lỗi hồi quy và kiểm tra thay đổi. Kho công khai chỉ chứa kiến thức đã lọc riêng tư. Không đưa khóa API, đường dẫn máy cá nhân, kịch bản riêng hoặc tài sản chưa có quyền phân phối lên GitHub. Kho chưa công bố giấy phép sử dụng chung; việc xem được mã hoặc tài liệu không tự cấp quyền tái phân phối.
+**Skill, tài liệu gốc và công cụ kiểm timeline là mã nguồn mở theo MIT, không thu phí cấp phép.** Bước lập kế hoạch không cần khóa API riêng; trình khách AI của bạn vẫn có thể tính quota. Kho không kèm engine bên thứ ba, giọng, nhạc, SFX hay video tham chiếu. Render, tạo giọng và công cụ ngoài có điều khoản riêng; skill không gọi dịch vụ tốn phí khi chưa được phép. Xem [phạm vi giấy phép](docs/THIRD_PARTY.md).
+
+[AGENTS.md](AGENTS.md) · [Đóng góp](CONTRIBUTING.md) · [Lịch sử thay đổi](CHANGELOG.md)

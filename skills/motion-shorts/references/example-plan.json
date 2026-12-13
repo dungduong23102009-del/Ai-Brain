@@ -1,0 +1,46 @@
+{
+  "title": "Vì sao băng nổi?",
+  "duration_ms": 35000,
+  "ratio": "9:16",
+  "style_status": "unresolved",
+  "shots": [
+    {
+      "id": "S01",
+      "beat": "hook",
+      "start_ms": 0,
+      "end_ms": 3500,
+      "visual": "Một viên đá nổi, viên bi thủy tinh cạnh đó chìm trong ly nước.",
+      "camera": "Cận ngang mặt nước, giữ được hai vật cùng lúc.",
+      "voice": "Cùng thả vào nước, sao viên đá nổi còn viên bi chìm?",
+      "sfx": "Hai tiếng tõm nhỏ, phân biệt thứ tự."
+    },
+    {
+      "id": "S02",
+      "beat": "explain",
+      "start_ms": 3500,
+      "end_ms": 10500,
+      "visual": "Hai hình minh họa có cùng lượng nước. Một hình bắt đầu đóng băng.",
+      "camera": "Khung so sánh cố định, tránh chuyển trục.",
+      "voice": "Hãy nhìn cùng một lượng nước trước và sau khi đóng băng."
+    },
+    {
+      "id": "S03",
+      "beat": "explain",
+      "start_ms": 10500,
+      "end_ms": 23500,
+      "visual": "Minh họa phân tử tạo mạng tinh thể có nhiều khoảng trống hơn; thể tích tăng, khối lượng giữ nguyên.",
+      "camera": "Tiến máy nhẹ rồi dừng để nhìn hình so sánh.",
+      "voice": "Trong băng, các phân tử xếp thành cấu trúc thưa hơn. Cùng khối lượng nhưng chiếm nhiều chỗ hơn: khối lượng riêng giảm.",
+      "caption": "Cùng khối lượng · thể tích lớn hơn"
+    },
+    {
+      "id": "S04",
+      "beat": "payoff",
+      "start_ms": 23500,
+      "end_ms": 35000,
+      "visual": "Trở lại ly đầu, đường mặt nước cắt ngang viên đá đang nổi.",
+      "camera": "Khớp lại khung ngang ở cảnh đầu, giữ nhịp kết.",
+      "voice": "Băng có khối lượng riêng thấp hơn nước lỏng, nên viên đá nổi. Phần chìm tạo đủ lực đẩy để giữ nó cân bằng."
+    }
+  ]
+}

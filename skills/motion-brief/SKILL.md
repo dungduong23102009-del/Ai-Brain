@@ -1,6 +1,7 @@
 ---
 name: motion-brief
 description: Lập hoặc rà brief, storyboard chức năng và bàn giao QA cho video Motion dựa trên Ai-Brain. Dùng khi cần chốt phong cách, tài sản khóa, revision và tiêu chí kiểm trước sản xuất. Không dựng video, tạo giọng, tải tài sản hay gọi dịch vụ tính phí.
+license: MIT
 ---
 
 # Motion Brief

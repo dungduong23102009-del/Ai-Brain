@@ -19,3 +19,5 @@ jobs:
           persist-credentials: false
       - name: Check repository structure
         run: python3 scripts/check_repo.py
+      - name: Check the example Shorts timeline
+        run: python3 skills/motion-shorts/scripts/check_timeline.py skills/motion-shorts/references/example-plan.json

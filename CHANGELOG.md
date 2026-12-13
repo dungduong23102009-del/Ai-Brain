@@ -185,4 +185,4 @@ User explicitly rejected the previous SKILL/PROFILE/QA as not yielding acceptabl
 
 ## 2026-12-13 — Làm rõ cách dùng và bảo trì kho
 - Thêm lối vào cho người đọc, hướng dẫn đóng góp, mẫu pull request và kiểm tra nhanh cấu trúc tài liệu.
-- Thêm skill `motion-brief` với ví dụ tổng hợp, không chạy sản xuất. Không đổi quy tắc Motion, các entry point hoặc lịch sử lỗi.
+- Thêm `motion-shorts` cho quy trình từ hook đến dựng và QA, ví dụ timeline kiểm được, và `motion-brief` cho bước lập hồ sơ. Công bố MIT cho nội dung gốc, tách rõ quyền bên thứ ba. Không đổi quy tắc Motion, các entry point hoặc lịch sử lỗi.
