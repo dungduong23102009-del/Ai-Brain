@@ -22,6 +22,8 @@ Hard gates: LOGIC (collision), FLOOR (floor contact), CAMIN (camera inside geome
 
 ## Q3 — ngôn ngữ, voice, audio
 
+- Laughter is a distinct SFX category, not a Vibi dialogue take: audition individual female laughter and small-group laughter separately; match the source timbre to the character/ensemble, cue it to visible acting, avoid a generic male laugh for a female character, and do not let canned laughter mask spoken lines. Record source URL/license and final asset path.
+
 - Comedy laugh-SFX gate: map individual laugh cues by character and a separate group-laugh cue; use only auditioned files from the project's actual SFX library when requested. Respect character-specific voice/gender direction (e.g. female laugh SFX for a female character); do not substitute male/group samples for a solo female laugh, do not synthesize or download replacement laughs without approval. Keep Vibi for locked dialogue/narration, not as an automatic replacement for requested laugh SFX.
 - Maintain a laugh cue sheet with asset filename/path, source/provenance, duration, trim, gain, pan and cue in/out. Time laughs after the triggering action, stagger individual reactions before group laughter, avoid obvious repeated loops, duck music, preserve dialogue intelligibility and punchline silence; audition isolated assets and final encoded mix at real speed.
 - Vibi provenance và voice mapping; không đổi thoại/speaker đã khóa. Final processed voice + Whisper language vi; timeline.py vi chỉ là draft. Kiểm từng unmatched/ambiguous token, repeated words, shot markers, số, đơn vị, acronym/code-switch, âm tiết có dấu; caption đúng script duyệt, theo cụm nghĩa và đúng timestamp. Font đầy đủ glyph và đọc được ở cỡ cuối. Retake cập nhật timeline/caption/lip sync.
@@ -52,6 +54,8 @@ Lần thay tài liệu này chỉ xác minh cấu trúc/CRC gói và nguồn; ch
 
 
 ## Q7 — comedy engine, climax and payoff
+
+- Episode-specific recurring gags must be staged as readable actions, not merely dialogue: preserve the locked adjacency/seat map; show the player who hides the most cards also being caught repeatedly; let the mirror/hair-adjusting action remain visible without obscuring the game; show the exact final-card state and the game's real auto-play trigger before the final card is played. The character's “AI” line is a joke, not proof that the game uses generative AI. Any sung/chant line must be original, not a borrowed melody or lyric.
 
 - Khóa seat map/blocking và quan hệ kề cạnh trước storyboard; kiểm continuity qua master/close-up/OTS/camera move. Không đổi vị trí nhân vật chỉ để tạo bố cục thuận tiện.
 - Giữ character-specific performance signatures do người dùng cung cấp (ví dụ một nhân vật có vóc dáng nhỏ nhưng tiếng cười rất lớn); chuyển chúng thành hành động, nhịp phản ứng và cue âm thanh có chủ đích, không biến đặc điểm cơ thể thành trò chế giễu.
