@@ -170,3 +170,7 @@ User explicitly rejected the previous SKILL/PROFILE/QA as not yielding acceptabl
 ## 2026-12-13 — ensemble comedy V01 visual audit
 - Recorded user-confirmed sightline issue and sampled-export evidence under ST-033/ST-025/ST-002: secret-screen reveal lacks causal staging; inconsistent hand design in insert, unclear phone transfer/contact, stiff seated poses and insufficient action evidence for work/grooming.
 - Require native-frame contact checks, consistent sightlines, prop grip/release and mute story proof. Export decode and loudness measured; no source-engine gates or corrected render verified. No private names, script, media or paths stored.
+
+
+## 2026-12-13 — ensemble comedy audio revision feedback
+- Logged user-requested pronunciation override, narrator and music replacement, separate solo/group laughter retakes and audible supporting-character dialogue under existing ST-008/ST-016/ST-028/ST-015/ST-033. Require distinct display/TTS text, speaker-to-export verification, audition and credit tracking. Scope is the current episode; no private dialogue or names stored. No corrected audio or video verified.
