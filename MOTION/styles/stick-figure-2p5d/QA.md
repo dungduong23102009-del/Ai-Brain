@@ -67,3 +67,11 @@ Lần thay tài liệu này chỉ xác minh cấu trúc/CRC gói và nguồn; ch
 - Phân biệt technical QA với thẩm mỹ: chỉ đóng lỗi sau khi có bằng chứng thử kịch bản/animatic và phản hồi người xem; chưa có thử nghiệm thì giữ open.
 
 - For private-information comedy, verify the viewer can identify who actually sees the screen and why others do not; a readable insert alone is not evidence of character sightline. Inspect matching wide/insert/reaction shots and prop model/hand consistency. For a phone placed on a table, inspect native frames through grip, transport, contact and release; no unsupported teleport or unexplained float. Verify seated support and actual keyboard/grooming gestures rather than relying on dialogue.
+
+
+## Q8 — seated-card / privacy staging audit (mandatory for ensemble table scenes)
+- A native collision-gate PASS does not certify that a flat 2D character card is convincingly seated in a 3D chair. Inspect the rendered silhouette and depth order manually.
+- Do not use a standing torso card positioned over a stool as a seated pose. The seat must support the pelvis/upper thighs, not cut through the abdomen. Show a connected hip → thigh → knee → lower-leg → foot chain, with feet resting on the floor or footrest. Chair back/seat must be layered behind the actor where appropriate; table occlusion must be intentional. If the existing rig cannot achieve this, change to a chair/pose/set arrangement that can.
+- Inspect every cast member in the master wide and close shots, plus consecutive native frames during lean, laugh, reach and turn. Reject detached shoes, missing thighs, seat-through-torso, hovering pelvis, rigid torso glued to seat, and repeated identical sitting poses.
+- For private phone content, never show the screen front-on in a master/wide shot or as an audience-facing insert. Keep elbows tucked and device close to the owner's body, with screen oriented to owner. Reveal only through a motivated POV of the character who sees it; confirm other characters' sightlines and attention. No arm extension/presentation gesture unless explicitly scripted.
+- Comedy QA must compare the final payoff against the user's locked premise. Do not replace a requested visual twist with generic group laughter or a deadline tag without approval. Require mute comprehension and a distinct escalation/payoff, not only dialogue or facial reactions.
