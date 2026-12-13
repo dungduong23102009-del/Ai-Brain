@@ -177,3 +177,8 @@ User explicitly rejected the previous SKILL/PROFILE/QA as not yielding acceptabl
 
 ## 2026-12-13 — contact and comedy repair
 - Appended anonymized observations to ST-025 / ST-002 / ST-015 / ST-005 / ST-033. Separate user-approved story changes from missing dialogue. No new IDs or closures.
+
+
+## 2026-12-13 — V02 user review: privacy staging, seated rig and comedy payoff
+- User rejected the V02 visual result: private phone UI remains audience-facing, seated character cards still read as attached to/intersecting stools, and comedy remains weak. Sampled frames support these observations; native collision hard-gates reported zero but did not cover the perceptual sprite/seat issue.
+- Added a recurrence to ST-002/ST-025/ST-015/ST-033 and mandatory QA Q8. Required a genuine seated pose with connected limbs and seat support, private phone UI restricted to motivated narrator POV, and restoration of the original split-table ceiling-look payoff. No private character names, dialogue or local paths recorded. No V03 render verified.
