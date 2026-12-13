@@ -49,6 +49,9 @@ Lần thay tài liệu này chỉ xác minh cấu trúc/CRC gói và nguồn; ch
 
 
 ## Q7 — comedy engine, climax and payoff
+
+- Khóa seat map/blocking và quan hệ kề cạnh trước storyboard; kiểm continuity qua master/close-up/OTS/camera move. Không đổi vị trí nhân vật chỉ để tạo bố cục thuận tiện.
+- Giữ character-specific performance signatures do người dùng cung cấp (ví dụ một nhân vật có vóc dáng nhỏ nhưng tiếng cười rất lớn); chuyển chúng thành hành động, nhịp phản ứng và cue âm thanh có chủ đích, không biến đặc điểm cơ thể thành trò chế giễu.
 - Với video hài, viết rõ comic engine trong một câu và khóa chuỗi nhân quả: setup → tín hiệu/hiểu lầm → phản ứng bị khai thác → escalation → payoff. Mỗi beat phải làm tình huống thay đổi; không chỉ tăng số lần nhân vật cười, chỉ tay hoặc nhìn nhau.
 - Cao trào phải có bằng chứng hình ảnh cho logic của trò đùa. Một cú lật không được dựa vào bố cục/ngón chỉ/hướng nhìn ngẫu nhiên nếu không có setup, động cơ và kết quả dễ đọc. Payoff phải trả lời hook và khiến chi tiết trước đó có ý nghĩa mới.
 - Thực hiện cold-read: người đọc không được giải thích trước; hỏi họ điều gì gây ra phản ứng, ai khai thác nó và vì sao kết thúc buồn cười. Thực hiện animatic/mute test cho hành động chính, sau đó xem ở tốc độ thật có thoại và âm thanh để kiểm timing, pause và reaction. Nếu người xem chỉ nhận ra hình ảnh lạ mà không diễn đạt được trò đùa, sửa script/shotbook trước khi render.
