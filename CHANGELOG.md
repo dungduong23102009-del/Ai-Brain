@@ -148,3 +148,9 @@ User explicitly rejected the previous SKILL/PROFILE/QA as not yielding acceptabl
 - User-confirmed feedback: the climax in a proposed Ricks Clips 2.5D short felt weak and its visual twist did not clearly communicate why it was funny. Added ST-033 (open) and QA Q7.
 - Prevention: require a single legible comic engine, causal escalation and a visual payoff that resolves the hook; reject arbitrary reaction tableaux without setup. Add cold-read, animatic/mute and real-time timing checks before production.
 - A replacement story direction using a character's involuntary facial reaction as an information signal was proposed. No audience test, animatic, render or aesthetic approval has been performed; episode-specific names and dialogue were not stored.
+
+
+## 2026-12-13 — cast blocking and signature laugh correction
+- User corrected the proposed climax: the user-avatar character is seated directly beside the co-lead; another supporting character is petite but has a notably loud laugh. Recorded this as an episode-scoped recurrence under ST-033 without publishing participant names.
+- Added seat-map continuity and character-specific acting-signature checks to QA Q7. The prior under-table phone/victory beat is not retained because it introduced an unsupported second game mechanic.
+- No animatic, render, audio test or aesthetic approval has been performed.
