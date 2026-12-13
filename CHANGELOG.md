@@ -154,3 +154,8 @@ User explicitly rejected the previous SKILL/PROFILE/QA as not yielding acceptabl
 - User corrected the proposed climax: the user-avatar character is seated directly beside the co-lead; another supporting character is petite but has a notably loud laugh. Recorded this as an episode-scoped recurrence under ST-033 without publishing participant names.
 - Added seat-map continuity and character-specific acting-signature checks to QA Q7. The prior under-table phone/victory beat is not retained because it introduced an unsupported second game mechanic.
 - No animatic, render, audio test or aesthetic approval has been performed.
+
+
+## 2026-12-13 — character-specific laughter SFX direction
+- User specified that laughter should use suitable sound effects from the project's SFX library: a female laugh SFX for the petite female character with a very loud laugh, distinct individual reactions where useful, and a separate group-laughter SFX for the whole table. Vibi remains for dialogue/narration; do not synthesize laughter or use a male laugh for the female character.
+- Added an open episode-specific recurrence under ST-015/ST-033 and an audio QA gate covering asset audition, cue timing, dialogue ducking and provenance. No SFX assets have yet been auditioned, mixed or rendered.
