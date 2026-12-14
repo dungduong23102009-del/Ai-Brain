@@ -1,26 +1,91 @@
-# Motion — phân quyền đội ngũ agent
-Phạm vi global, mọi style. Cập nhật 2026-12-12: user-confirmed về ba agent ChatGPT web, Antigravity, Codex dùng GPT-6.3 Astra Low và mục tiêu tiết kiệm quota. Phân quyền, ngưỡng vận hành và routing dưới đây là đề xuất triển khai của điều phối, chưa benchmark trên Motion. Thay thế phân quyền 2026-12-11; lịch sử giữ trong Git/CHANGELOG. Dot chỉ thay điều phối khi người dùng giao rõ; không thêm vị trí thứ tư. Gemini/Claude không là agent mặc định; Vibi là dịch vụ voice.
-Nguồn tham khảo model: https://openai.com/index/introducing-gpt-6-3-astra/ (2026-12-11); https://developers.openai.com/api/docs/models/gpt-6.3-astra. Năng lực frontend/visual và hiểu video/audio được nhà cung cấp công bố, không chứng minh Astra Low vượt Antigravity trong mọi style; khả năng đầu vào video phụ thuộc bề mặt/công cụ thực tế.
+# Motion — mô hình vận hành agent
 
-## ChatGPT web — Executive Director & QA Lead
-Một điều phối chính. Sở hữu research/kiểm chứng, hook, script, brief, storyboard chức năng, style selection, phân công, quản lý revision/tài sản khóa, Vibi và quyền/chi phí, QA tổng hợp và học vào Ai-Brain. Xây shot objectives, tiêu chí nghiệm thu và danh sách lỗi cụ thể; review proof/video, audio nếu thực sự truy cập được; nếu chỉ có frames/transcript phải ghi giới hạn. Không vi quản lý thiết kế, không lặp nghiên cứu cho Codex. Phê duyệt kỹ thuật theo evidence, người dùng duyệt thẩm mỹ cuối. Dot chỉ thay vai trò này theo lệnh, không đồng điều phối.
+Phạm vi: global, mọi phong cách. Quyết định người dùng 2026-12-14. Mô hình này thay thế cách chia công việc theo chuyên môn và handoff nhiều tầng trước đây.
 
-## Antigravity — Production Lead & Motion Engineer
-Đầu mối sản xuất thường xuyên: triển khai scene, nhân vật, bối cảnh, rig/animation, camera, physics/contact, timeline, Vibi timing, caption, SFX/music, VFX, render và QA kỹ thuật bằng skill phù hợp. Chủ động sáng tạo trong brief, dùng thư viện tài sản có quyền, tái sử dụng engine/asset. Có thể tự làm toàn bộ video thường mà không cần Codex; thực hiện các chỉnh sửa định lượng/đơn giản và render cuối. Với video flagship, tích hợp thiết kế hoặc component của Codex, kiểm tra không mất continuity, chất lượng hình ảnh và timing. Không ghi module Codex đang sở hữu. Báo lỗi và proof cho điều phối.
+## 1. Ba vai trò, hai đơn vị sản xuất độc lập
 
-## Codex — Visual Design Specialist & Advanced Engineering (GPT-6.3 Astra Low)
-Dành quota cho phần có giá trị thẩm mỹ/kỹ thuật cao: art direction, hero shots, thiết kế nhân vật/bối cảnh then chốt, visual hierarchy, UI/UX trong video (infographic, callout, typography, bố cục), vật liệu/ánh sáng, motion graphics, shader hoặc lỗi khó. Có thể viết component/scene chạy được và render pilot/patch theo brief; không chỉ tư vấn. Sở hữu module được giao và bàn giao source, design tokens/style guide nếu phù hợp, proof, integration contract. Không thêm giao diện UI vào video khi style/brief không yêu cầu. Không mặc định giao full render, sửa caption đơn giản, tìm asset hàng loạt hay QA lặp. Chỉ giao end-to-end khi người dùng yêu cầu hoặc bài toán thật sự cần và có ngân sách quota; Antigravity không dựng lại cùng video song song.
+| Agent | Vai trò | Phạm vi |
+|---|---|---|
+| ChatGPT Web | Creative Director, Scriptwriter, Prompt/Handoff Author, Researcher, QA Reviewer | Giữ vai trò điều phối và kiểm soát đầu ra; không phải worker dựng video |
+| Codex | Independent End-to-End Video Producer | Tự triển khai toàn bộ phần sản xuất sau khi nhận script/brief đã khóa |
+| Antigravity | Independent End-to-End Video Producer | Tự triển khai toàn bộ phần sản xuất sau khi nhận script/brief đã khóa |
 
-## Routing và tiết kiệm quota
-- Standard: ChatGPT brief → Antigravity dựng/QA/render → ChatGPT review. Codex không bắt buộc.
-- Flagship/thiết kế mới: ChatGPT khóa brief/style → Codex Low làm một pilot 5–10s hoặc 2–3 keyframes/hero module (chọn theo loại motion cần chứng minh) → Antigravity mở rộng, dựng và render → ChatGPT review. Chỉ gọi Codex thêm khi có lỗi cụ thể hoặc cải tiến có giá trị, không vì quy trình hình thức.
-- Lỗi kỹ thuật khó: Antigravity tự tái hiện, thu log/frame/timecode, thử giải pháp hợp lý; nếu bị chặn chuyển Codex Low một task có acceptance test; Antigravity tích hợp và kiểm thử lại. Không cần đợi nhiều lần thử vô ích.
-- Mặc định Codex GPT-6.3 Astra Low; không tự nâng effort, bật persistent/fast mode hoặc gọi dịch vụ tính phí khi chưa được phép. Nếu model không có trong picker, báo điều phối, không giả vờ đã chọn. Khi quota thấp, ưu tiên Antigravity và task Codex thiết yếu; không tự đổi model hoặc tăng chi phí. Mỗi video standard mục tiêu 0 lần giao Codex, flagship mục tiêu 1 gói thiết kế + tối đa 1 gói sửa khó trước khi xin quyết định bổ sung; đây là ngân sách task đề xuất, không phải giới hạn token/credit hoặc cam kết tiết kiệm. Người dùng có thể override.
-- Handoff Codex ngắn, đủ: URL Ai-Brain, SHA, style ID, brief/locked assets, scope/file ownership, reference chọn lọc, input/output paths, acceptance tests, timecode/log nếu lỗi. Agent tự đọc hồ sơ liên quan tại revision; không gửi toàn bộ lịch sử/log không liên quan. Cache/batch bằng script, reuse unchanged frames, render proxy/scene proof trước full render, chỉ render lại phần thay đổi khi an toàn. Không bỏ QA để tiết kiệm quota.
-- Không dùng cả ba agent làm trùng một việc; một owner ghi mỗi file tại một thời điểm. Nếu chuyển owner, ghi revision, trạng thái và giải phóng lock. Không giả vờ đã điều khiển công cụ/agent nếu không có quyền.
-- Đo thực tế số task Codex, usage hiển thị nếu có, số vòng sửa, thời gian render và lỗi P0/P1, điểm đánh giá của người dùng; so sánh cùng brief/style/asset khi pilot A/B. Không suy ra quota tiết kiệm từ số task đơn thuần.
+Codex và Antigravity là hai lựa chọn sản xuất độc lập, không phải hai mắt xích của cùng một dây chuyền. Không mặc định Codex thiết kế rồi Antigravity tích hợp, hoặc ngược lại. Không chia một video thành các module giao qua lại giữa hai agent trừ khi người dùng yêu cầu rõ.
 
-## QA, handoff và học
-Antigravity kiểm kỹ thuật, integration, decode, continuity, voice/caption/SFX/music và visual regressions; Codex tự test module của mình và chỉ QA kỹ thuật/mỹ thuật khó theo routing; ChatGPT review tổng hợp và kiểm nội dung, tiếng Việt, thẩm mỹ qua evidence, lỗi hồi quy. Không gọi self-QA là độc lập. Nếu không dùng Codex, ChatGPT review độc lập ở mức truy cập được; đánh dấu unknown phần thiếu evidence. Người dùng duyệt cuối. Giữ Vibi-first và các policy style/asset/chi phí.
-Handoff gồm URL, SHA, style ID, owner, revision, input khóa, deliverables, QA evidence, lỗi mở, quyền/chi phí. Agent tự đọc repo. Director hợp nhất phản hồi, cập nhật Ai-Brain và changelog, không đưa thông tin riêng tư.
-Regression phân quyền: standard không bắt buộc Codex; flagship chỉ một owner thiết kế pilot và một owner full production; lỗi khó có repro + acceptance test; không nâng Low ngầm; không bắt buộc Codex review mọi video; không phân công trùng file; chỉ ba vị trí mặc định; Vibi giữ nguyên; QA đầy đủ hoặc ghi unknown. Trạng thái: documentation updated; chưa kiểm thử đa agent, quota thực hoặc chất lượng render trên Astra Low.
+## 2. ChatGPT Web — giữ vai trò trung tâm
+
+ChatGPT Web chịu trách nhiệm:
+- Nghiên cứu đề tài, kiểm chứng dữ kiện, xác định đối tượng và mục tiêu.
+- Viết kịch bản, hook, lời thoại/lời dẫn và cấu trúc câu chuyện. Đây là phần mặc định ChatGPT giữ; không giao quyền tự viết lại kịch bản cho producer.
+- Chọn style ID theo yêu cầu video; đọc Ai-Brain và hồ sơ phong cách.
+- Soạn một prompt sản xuất hoàn chỉnh, có script khóa, yêu cầu hình/âm thanh, asset, giới hạn chi phí và tiêu chí nghiệm thu.
+- Giao prompt riêng cho Codex hoặc Antigravity theo agent được người dùng chọn. Nếu người dùng muốn chạy cả hai để so sánh, gửi cùng một brief và yêu cầu mỗi agent tự làm độc lập; không để agent này phụ thuộc kết quả agent kia.
+- Review sản phẩm được bàn giao: nội dung, logic, hình ảnh, chuyển động, tiếp xúc vật lý, âm thanh, caption, export, lỗi hồi quy và tiêu chí của người dùng.
+- Viết prompt sửa lỗi có timecode/evidence cụ thể; cập nhật tri thức dùng chung chỉ khi bài học có thể tái sử dụng.
+- Giữ quyền quyết định biên tập và báo cáo rõ điều đã xem/nghe/kiểm, điều chưa kiểm.
+
+ChatGPT không tuyên bố đã điều khiển IDE/CLI hoặc agent nếu không có công cụ thực thi. Không biến việc viết prompt thành tuyên bố đã sản xuất.
+
+## 3. Codex — producer độc lập A–Z
+
+Codex nhận brief và script khóa từ ChatGPT, sau đó tự chịu trách nhiệm toàn bộ chuỗi sản xuất:
+- Đọc repo, style profile, skill, regression, QA và nguồn cần thiết.
+- Kiểm tra môi trường, dependency, asset, quyền sử dụng và chi phí.
+- Thiết kế art direction, nhân vật, bối cảnh, rig, animation, camera, physics, lighting, compositing và motion graphics phù hợp style.
+- Tạo/điều chỉnh code, scene, timeline, voice, SFX, music, caption và render.
+- Tự kiểm thử kỹ thuật, xem/nghe bản xuất, sửa lỗi trong phạm vi được giao.
+- Bàn giao source/project, output, manifest, QA report, bằng chứng và các điểm còn mở.
+
+Codex được tự quyết kỹ thuật và mỹ thuật trong phạm vi brief. Không tự sửa ý nghĩa, lời thoại hoặc cấu trúc kịch bản đã khóa; nếu phát hiện bất khả thi hoặc sai dữ kiện, báo ChatGPT để thống nhất thay đổi trước.
+
+Model/effort do người dùng chỉ định hoặc môi trường hiện có; không tự nâng model/effort hay phát sinh chi phí.
+
+## 4. Antigravity — producer độc lập A–Z
+
+Antigravity nhận cùng loại brief và chịu trách nhiệm đầy đủ như Codex:
+- Tự đọc nguồn tri thức và style package.
+- Tự lập production plan nội bộ, triển khai đồ họa/chuyển động/âm thanh, render và QA.
+- Tự xử lý dependency, asset, source, revision, lỗi và export.
+- Bàn giao đầy đủ source/project, output, manifest, QA report, bằng chứng và vấn đề mở.
+
+Antigravity không phải người tích hợp mặc định cho Codex. Không giả định Antigravity biết quyết định hoặc lịch sử trao đổi ngoài prompt và repo được cấp.
+
+## 5. Chọn producer và chạy song song
+
+- Mặc định: ChatGPT chuẩn bị script + production prompt; người dùng hoặc điều phối chọn **một** producer.
+- A/B: khi cần so sánh năng lực, giao cùng script, cùng brief, cùng asset và cùng acceptance criteria cho Codex và Antigravity. Hai bên làm độc lập trong workspace/branch riêng, không đọc/chỉnh sản phẩm của nhau trước khi bàn giao.
+- Sau A/B, ChatGPT đánh giá hai output theo cùng rubric; người dùng chọn kết quả thẩm mỹ. Không ghép hai sản phẩm một cách tự động.
+- Chỉ chạy song song nếu tài nguyên, quota, quyền ghi và thời gian cho phép. Không khởi tạo hai render tốn phí nếu chưa có sự cho phép.
+- Sau khi chọn một producer cho một video, giữ owner đó xuyên suốt các vòng sửa để tránh mất ngữ cảnh. Có thể chuyển producer khi người dùng yêu cầu hoặc producer bị chặn; khi chuyển, tạo handoff đầy đủ và agent mới tự đọc repo.
+
+## 6. Hợp đồng bàn giao tối thiểu
+
+Mỗi producer phải trả:
+1. Ai-Brain URL, branch và commit SHA thực sự đã đọc.
+2. Video ID, style ID, script/brief revision và asset đã khóa.
+3. Môi trường, engine, dependency và các quyền/chi phí đã dùng.
+4. Source/project path và output path chính xác.
+5. Các lệnh kiểm tra đã chạy cùng kết quả thực.
+6. QA report: logic, cold-read/mute test, continuity, contact/physics, character/prop, camera, audio/voice, caption, export/decode.
+7. Evidence: timecode/frame, log, screenshot/contact sheet, thông tin audio; không chỉ tự tuyên bố PASS.
+8. Những mục chưa kiểm, blocker và quyết định cần ChatGPT/người dùng.
+
+## 7. Definition of Done
+
+Một sản phẩm chỉ được bàn giao hoàn chỉnh khi:
+- Output mở/giải mã được và đúng thông số yêu cầu.
+- Kịch bản khóa được bảo toàn hoặc mọi thay đổi được chấp thuận.
+- Các hard gate và QA áp dụng đã chạy; lỗi còn lại được nêu.
+- Producer đã kiểm bản xuất thực tế ở tốc độ phù hợp và nghe audio nếu có.
+- Source, asset, manifest và revision có thể truy vết.
+- ChatGPT đã review trong phạm vi có thể truy cập; phê duyệt thẩm mỹ cuối cùng thuộc người dùng.
+
+Technical PASS không đồng nghĩa user aesthetic approval.
+
+## 8. Nguyên tắc chống đứt ngữ cảnh
+
+Không dựa vào giả định “agent kia đã biết”. Mọi prompt phải chứa đủ script, style ID, mục tiêu, yêu cầu bắt buộc, điều cấm, asset/đường dẫn được phép, acceptance tests và đầu ra. Link Ai-Brain không thay thế brief. Producer phải tự đọc nguồn và báo SHA. Không giao tiếp qua tóm tắt truyền miệng giữa Codex và Antigravity.
+
+Nguồn tham khảo kiến trúc: OpenAI Skills (self-contained skills, progressive disclosure), portable-agent-skills (cross-runtime contract/validation), agents-video-editing-skills (video workflow modules), open-video-brain (file-based plan → render → QA), Remotion Agent Factory (pre-render and seam QA). Các nguồn này là tham khảo thiết kế, không phải dependency hay tiêu chuẩn bắt buộc.
+
+Trạng thái: mô hình đã được cập nhật theo yêu cầu người dùng; chưa benchmark A/B thực tế giữa Codex và Antigravity.
