@@ -86,4 +86,4 @@ if __name__ == "__main__":
     if problems:
         print("\n".join(problems), file=sys.stderr)
         sys.exit(1)
-    print("PASS: local Markdown links, Motion style inventory, packaged skill metadata.")
+    print("PASS: root/README links, docs, Motion style inventory, packaged skill metadata.")
