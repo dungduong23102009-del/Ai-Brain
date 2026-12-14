@@ -1,21 +1,20 @@
 # Global regressions — lỗi độc lập phong cách
+
 ## GL-001 — mặc định hóa một phong cách
-- Ngày: 2026-12-11. Nguồn: phản hồi trực tiếp của người dùng (user-confirmed).
-- Phạm vi: global. Severity P1.
-- Triệu chứng: cách diễn đạt và quy trình có thể khiến AI hiểu Ai-Brain chỉ tập trung vào một style hoặc coi style đầu tiên là mặc định. Người dùng yêu cầu thư viện nhiều style ngang hàng và hỏi lựa chọn khi video mới chưa rõ style.
-- Nguyên nhân: thiếu cổng xác định style rõ ràng trong tài liệu chung; không quy kết lỗi render.
-- Phòng ngừa: STYLE_SELECTION.md; không có default toàn dự án; khi chưa chọn, hỏi trước dựng; khi đã chọn hoặc đang tiếp tục video đã khóa style, không hỏi lại. Không áp luật riêng style lên style khác.
-- Regression: video mới chưa style → hỏi; video mới nêu style → không hỏi; sửa video có style → giữ style; style mới rõ → tạo draft; chỉ nghiên cứu skill → không ép chọn; hybrid rõ → ghi phạm vi; video mới sau một video khác → không kế thừa ngầm.
-- Trạng thái: fixed-unverified (đã cập nhật quy tắc tài liệu; chưa kiểm thử hành vi thực tế của các agent qua phiên mới). Kiểm tra lại file và commit không thay thế kiểm thử hành vi.
+- Phạm vi: global; user-confirmed.
+- Phòng ngừa: không có default toàn dự án; hỏi khi style video mới chưa rõ; giữ style đã khóa khi sửa.
+- Test: video mới có/không có style, tiếp tục video cũ, nghiên cứu skill, hybrid.
+- Trạng thái: policy cập nhật; cần kiểm tra hành vi định kỳ.
 
-## GL-002 — lựa chọn nhà cung cấp giọng nói
-- Ngày: 2026-12-11; nguồn: yêu cầu trực tiếp người dùng (user-confirmed), scope global, P1. Phản hồi xác định Vibi là nhà cung cấp chính cho mọi video; trước đó hồ sơ Cutaway để nhà cung cấp tùy chọn. ST-028 ghi quy tắc kiểm provider và nhận diện giọng ở style 2.5D.
-- Phòng ngừa và regression: VOICE_POLICY.md; mặc định Vibi, không tự fallback, kiểm provider provenance, credit, voice mapping, audio/timing. Không thay giọng hoặc audio đã duyệt nếu không được yêu cầu.
-- Trạng thái: fixed-unverified (quy tắc tài liệu được sửa; chưa thực hiện synthesis hoặc kiểm thử hành vi agent).
+## GL-002 — thay đổi voice provider/take ngoài ý muốn
+- Phạm vi: global; user-confirmed.
+- Phòng ngừa: Vibi-first, không tự fallback, giữ take khóa, kiểm credit và xin phép chi phí.
+- Test: Vibi khả dụng/không khả dụng, audio khóa, video không có lời.
+- Trạng thái: policy cập nhật; không phải bằng chứng synthesis.
 
-## GL-003 — lẫn dữ liệu episode vào tri thức chung
-- Ngày: 2026-12-14; nguồn user-confirmed; global, P1.
-- Dạng lỗi: ghi diễn biến, phản hồi hoặc tiêu chí riêng của một video vào hồ sơ style/QA/changelog, khiến agent áp nhầm vào video khác.
-- Phòng ngừa: cổng tổng quát hóa theo LEARNING_PROTOCOL; chi tiết chỉ ở workspace riêng; giữ ID lỗi ổn định, không commit khi không có bài học mới.
-- Test: đổi tên, cast, prop và tình huống trong một brief giả định; quy tắc phải vẫn hữu ích nếu điều kiện kích hoạt còn đúng. Rà nội dung PR, không có nhật ký tập hoặc thông số export riêng.
-- Trạng thái: cập nhật tài liệu, chưa kiểm thử hành vi đa agent.
+## GL-003 — phân mảnh ngữ cảnh giữa producer
+- Phạm vi: global; user feedback.
+- Triệu chứng: handoff chuyên môn nhiều tầng khiến agent thiếu bối cảnh và sản phẩm không nhất quán.
+- Phòng ngừa: ChatGPT giữ script/brief/review; Codex và Antigravity đều producer A–Z; một owner/video; không chia design/build/integration; A/B độc lập.
+- Test: mỗi producer tự đọc cùng revision, giữ script, bàn giao source/output/QA evidence.
+- Trạng thái: policy cập nhật; cần benchmark thực tế.
