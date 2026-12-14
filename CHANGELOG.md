@@ -1,23 +1,25 @@
-# Changelog — tri thức và công cụ
+# Changelog
 
-Chỉ ghi thay đổi thư viện, chính sách, skill và kiểm tra tự động. Chi tiết QA từng video thuộc workspace riêng, không thuộc changelog này. Lịch sử Git trước đợt chuẩn hóa không bị viết lại.
+## 2026-12-14 — Agent model and knowledge-scope redesign
+- Hai producer độc lập A–Z: Codex hoặc Antigravity. ChatGPT Web giữ research, script, prompt, điều phối và review.
+- Một producer owner/video; A/B độc lập chỉ khi được yêu cầu.
+- Cấm ghi lỗi, feedback, nhân vật, thoại, timecode, cảnh, asset hoặc nhật ký riêng từng video vào Ai-Brain public.
+- Tổng quát hóa QA và regression 2.5D; acceptance criteria theo video ở workspace riêng.
+- Tham khảo OpenAI Skills, portable-agent-skills, agents-video-editing-skills, open-video-brain và Remotion Agent Factory.
+- Chưa benchmark A/B; chưa tuyên bố chất lượng render cải thiện.
 
-## 2026-12-09 — khởi tạo
-- Thiết lập giao thức học, hồ sơ 2.5D, ID hồi quy và QA.
+## 2026-12-13 — Public skills and onboarding
+- Thêm Motion Shorts, Motion Brief, quickstart song ngữ, storyboard mẫu, timeline validator và CI.
+- MIT chỉ áp dụng cho nội dung gốc có quyền cấp phép; quyền bên thứ ba tách riêng.
 
-## 2026-12-10 — mở rộng quy tắc 2.5D
-- Bổ sung nguyên tắc về contact, staging, camera, âm thanh, backend render, voice provenance và phân biệt mô hình thực/abstraction.
+## 2026-12-12 — Ricks Clips 2.5D engine
+- Chỉ định Animated Shorts Kit v4 Vietnamese-ready làm engine/workflow chính cho style stick-figure-2p5d.
+- Giữ các style khác độc lập; không fallback renderer ngầm.
 
-## 2026-12-11 — thư viện đa phong cách
-- Thêm hồ sơ draft Cutaway và Roblox; cổng chọn style, Vibi-first, phân quyền ba agent và chuẩn tổ chức workspace.
+## 2026-12-11 — Global policies
+- Xác lập thư viện đa phong cách, style selection, Vibi-first, quy chuẩn file/project và bảo mật.
 
-## 2026-12-12 — Kit v4 và routing
-- Animated Shorts Kit v4 trở thành engine chính cho 2.5D; thay playbook cũ, giữ ID hồi quy. Bổ sung thumbnail continuity, fact-check và routing tiết kiệm quota. Không coi tài liệu là bằng chứng render.
+## 2026-12-09 — Initial knowledge base
+- Khởi tạo giao thức agent, hồ sơ 2.5D, QA và regression taxonomy.
 
-## 2026-12-13 — Motion Shorts public
-- Bổ sung motion-shorts, motion-brief, ví dụ timeline, CI, README song ngữ, MIT cho nội dung gốc và hướng dẫn quyền bên thứ ba.
-- Bổ sung nguyên tắc comedy payoff, seated rig, sightline và parity Lite/Full; không xác nhận đã sửa mọi lỗi.
-
-## 2026-12-14 — tách tri thức khỏi nhật ký video
-- Tổng quát hóa ST-001–033, giữ toàn bộ ID, loại chi tiết episode khỏi danh mục/QA/changelog hiện hành; thêm GL-003 và cổng tổng quát hóa. Cập nhật hướng dẫn agent và workspace riêng.
-- Vibi-first giữ nguyên; không dùng ghi chú model lịch sử làm chỉ định provider. Mở rộng kiểm tra liên kết Markdown. Không tuyên bố đã sửa video hay di chuyển dữ liệu vào workspace riêng.
+Changelog public chỉ ghi thay đổi kiến trúc, policy, skill, validator và bài học khái quát hóa. Không ghi nhật ký từng video. Git history cũ có thể còn nội dung trước policy; không rewrite nếu chưa được yêu cầu.
