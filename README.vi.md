@@ -78,4 +78,4 @@ python skills/motion-shorts/scripts/check_timeline.py skills/motion-shorts/refer
 
 ## Đóng góp
 
-Một lỗi có clip/timestamp và cách thử lại giúp ích hơn một góp ý chung. Xem [cách đóng góp](CONTRIBUTING.md), [quy tắc cho agent](AGENTS.md) và [lịch sử thay đổi](CHANGELOG.md). Không đưa tài sản riêng hoặc thông tin nhạy cảm vào issue, PR hay commit công khai.
+Giữ clip, timestamp và bằng chứng từng video ở workspace riêng. Chỉ đóng góp quy tắc phòng ngừa tổng quát và phép thử độc lập, không ghi chi tiết từng video. Xem [cách đóng góp](CONTRIBUTING.md), [quy tắc cho agent](AGENTS.md) và [lịch sử thay đổi](CHANGELOG.md). Không đưa tài sản riêng hoặc thông tin nhạy cảm vào issue, PR hay commit công khai.

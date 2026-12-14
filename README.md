@@ -74,4 +74,4 @@ Repository checks cover documentation links, the style inventory, and the exampl
 
 ## Contributing
 
-A concrete failure with a timestamp, expected behavior, and a way to reproduce it is more useful than a broad style note. Start with the [contribution guide](CONTRIBUTING.md), [agent instructions](AGENTS.md), or [changelog](CHANGELOG.md). Keep private scripts, credentials, and unlicensed assets out of the public repository.
+Keep concrete failures, timestamps and revision evidence in the private production workspace. Contribute only reusable prevention rules and independent regression tests, without episode details. Start with the [contribution guide](CONTRIBUTING.md), [agent instructions](AGENTS.md), or [changelog](CHANGELOG.md). Keep private scripts, credentials, and unlicensed assets out of the public repository.

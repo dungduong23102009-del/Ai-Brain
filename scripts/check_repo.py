@@ -49,7 +49,7 @@ def check(root):
         if not 1 <= len(desc) <= 1024 or desc in {'""', "''"}:
             errors.append(f"{skill.relative_to(root)}: invalid or missing description")
 
-    docs = [root / name for name in ("README.md", "CONTRIBUTING.md")]
+    docs = sorted(root.glob("*.md"))
     docs.extend(sorted((root / "docs").glob("**/*.md")))
     docs.extend(sorted((root / "MOTION").glob("**/*.md")))
     docs.extend(sorted((root / "skills").glob("**/*.md")))

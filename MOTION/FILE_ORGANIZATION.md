@@ -90,3 +90,6 @@ Không ép project cũ vào cấu trúc mới bằng một lần di chuyển l�
 - Registry, checksum, provenance, rights và path hợp lệ.
 - Handoff và QA report trỏ đúng revision.
 - Các lệnh validator/typecheck cần thiết đã chạy; phần chưa chạy phải ghi rõ.
+
+## 8. Tách nhật ký video khỏi Ai-Brain
+Báo cáo lỗi, feedback, timestamp, log render, trạng thái sửa, thoại và handoff của từng video ở `projects/<project-id>/reports/` hoặc `handoffs/` trong workspace riêng. Không đồng bộ sang Ai-Brain kể cả dưới dạng case ẩn danh. Chỉ đưa quy tắc tái sử dụng vào kho theo [LEARNING_PROTOCOL.md](LEARNING_PROTOCOL.md).
