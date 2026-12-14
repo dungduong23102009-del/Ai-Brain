@@ -1,17 +1,21 @@
 # Vòng lặp học tập
-Read → Resolve style (nếu sản xuất) → Plan → Produce → Review → Learn → Verify → Commit.
 
-## Ranh giới tri thức (user-confirmed 2026-12-14)
-- **Global:** quy tắc thực sự áp dụng xuyên phong cách.
-- **Style:** dạng lỗi và kỹ thuật tổng quát, điều kiện áp dụng, quy tắc phòng ngừa và test hồi quy của đúng style. ID ổn định; không chép nguyên phản hồi riêng tập.
-- **Episode (riêng tư):** tên video, cast, lời thoại, gag, timestamp, revision render, log, số đo, ảnh, nhận xét, trạng thái sửa và bằng chứng. Lưu trong workspace sản xuất, ví dụ `projects/<project-id>/reports/`; không lưu trên Ai-Brain, kể cả đã ẩn danh. Không tự tạo kho public/archive thay thế.
+Read → Resolve scope/style → Plan → Produce → Review → Generalize → Verify → Commit.
 
-## Cổng học trước commit
-1. Khi nhận phản hồi, lưu chi tiết vào QA riêng nếu truy cập được; nếu không, báo giới hạn và giao ghi chú riêng cho người dùng. Không giả vờ đã lưu.
-2. Hỏi: quy tắc có còn đúng khi đổi video, nhân vật và đạo cụ không? Có điều kiện áp dụng và test độc lập không? Nếu không, chỉ giữ ở episode. Không tự suy ra sở thích toàn dự án từ một yêu cầu riêng.
-3. Nếu có bài học tái sử dụng, cập nhật ID cũ; chỉ tạo ID mới cho dạng lỗi thực sự khác. Ghi nguồn ở mức loại bằng chứng (user-confirmed/observed/proposed), nguyên nhân nếu đã xác định, phạm vi, mức nghiêm trọng, phòng ngừa và test. Nếu không có bài học mới, không commit chỉ để ghi tái phạm.
-4. Tách trạng thái kiểm chứng quy tắc khỏi trạng thái bản render. Không xóa ID hoặc coi lỗi đã sửa vì tài liệu/CI pass. CHANGELOG chỉ ghi thay đổi tri thức, schema, workflow hoặc tool; không ghi diễn biến từng video.
-5. Đọc HEAD, kiểm scope và quyền riêng tư, chạy kiểm tra repo, commit/PR, xác minh SHA. Nếu không ghi được, giao patch đã tổng quát hóa; không force-push.
+## Phạm vi tri thức
+- **Global:** nguyên tắc độc lập phong cách.
+- **Style:** nguyên tắc tái sử dụng trong một phong cách.
+- **Episode-private:** script, nhân vật, cảnh, timecode, asset, feedback và lỗi chỉ của một video; chỉ lưu trong workspace riêng tư.
+- Phân biệt proposed, observed, user-confirmed và superseded.
+
+## Cổng khái quát hóa
+Chỉ ghi vào repo nếu bài học áp dụng được cho nhiều video, có thể diễn đạt không nhắc chi tiết video cụ thể, và có phép thử tái sử dụng. Nếu không đạt đủ ba điều kiện, giữ riêng tư; không tạo regression chung.
+
+## Regression
+Chỉ chứa ID, phạm vi, triệu chứng khái quát, nguồn loại, nguyên nhân đã xác định, phòng ngừa, test, severity và trạng thái. Không chứa episode ID, tên video/người, thoại, timecode, cast map, asset riêng hoặc lịch sử sửa một bản cụ thể. Chỉ ghi tái phạm khi lỗi chung xuất hiện độc lập qua nhiều trường hợp.
+
+## Review và commit
+Tách technical PASS, visual QA, audio QA và user aesthetic approval. Không đóng regression vĩnh viễn vì một video đã sửa. Đọc lại file sau cập nhật và xác minh SHA/commit. Không rewrite history/force-push. Nếu không có quyền ghi, cung cấp patch.
 
 ## Handoff
-Ghi style ID, SHA, ID lỗi áp dụng, tài sản khóa, scope, owner, QA evidence và vấn đề mở trong handoff riêng. Agent tự đọc repo. Không đưa handoff riêng lên Ai-Brain. Không lấy style cũ làm mặc định; theo [STYLE_SELECTION.md](STYLE_SELECTION.md). Không đóng lỗi theo phê duyệt suy diễn.
+Ghi Ai-Brain URL, SHA, style ID, brief/script revision, asset khóa, source/output path, QA evidence và blocker. Codex và Antigravity tự đọc repo; không coi tóm tắt là nguồn duy nhất. Không commit nội dung episode-private.
