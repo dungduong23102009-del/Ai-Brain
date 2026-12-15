@@ -37,6 +37,7 @@ Chỉ lưu lỗi có thể tái diễn giữa nhiều video. Không lưu nhật 
 | ST-031 | Thumbnail lệch identity video | Dùng frame thật làm reference | Side-by-side audit | P1 |
 | ST-032 | Dữ kiện/nhãn thời gian sai | Fact-check, rõ đơn vị/lịch, nguồn | Claim-to-source audit | P0 |
 | ST-033 | Comedy engine/payoff yếu | Tương tác có động cơ, setup → escalation → causal turn → callback; mỗi gag phải thay đổi tình huống hoặc minh họa dữ kiện, không lấn giải thích | Cold-read và mute animatic; xác định setup/payoff và kiểm khoảng nghỉ cho reaction, không đánh đồng nhiều SFX với hài hước | P1 |
+| ST-034 | Thế giới 2.5D bị giản lược thành nền 2D phẳng | Giữ phân vai rõ: character card có thể phẳng 2D, nhưng set và props chủ đạo phải là hình học 3D toon; bố trí foreground/midground/background, occlusion, ánh sáng và bóng có tương tác thực | Render camera truck/arc ngắn; xác minh parallax, perspective, occlusion, cast/contact shadows và sự hòa nhập của nhân vật vào set; graphic insert phẳng phải là ngoại lệ có chủ đích | P1 |
 
 Các ID là taxonomy phòng ngừa, không phải trạng thái sửa của video. Bằng chứng từng sản phẩm nằm trong QA report riêng tư.
 
