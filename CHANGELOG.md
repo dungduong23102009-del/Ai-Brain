@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-15 — Contact and state-change continuity QA
+- Mở rộng kiểm tra actor–actor contact, tư thế ngồi/điểm tựa, và hậu quả nhìn/nghe của thao tác đổi trạng thái môi trường.
+- Bổ sung ST-035; siết kiểm định transition để tránh crop/wipe gây cảm giác lỗi render.
+
 ## 2026-12-15 — 2.5D depth-integrity QA
 - Bổ sung ST-034 và tiêu chí QA phân biệt character card 2D với môi trường/đạo cụ 3D toon thực; yêu cầu kiểm parallax, occlusion, perspective và contact shadows. Đây là quy tắc phòng ngừa tổng quát, không phải kết luận nguyên nhân của một episode.
 
