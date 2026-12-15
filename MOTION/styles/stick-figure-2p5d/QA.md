@@ -18,6 +18,9 @@ Checklist này chỉ chứa tiêu chí tái sử dụng; acceptance criteria ri�
 - Character card 2D hòa nhập thế giới low-poly 3D; silhouette, tỷ lệ, costume/phụ kiện nhất quán.
 - Kiểm rig, khớp, tay/chân, scale, foot plant; không méo, trượt, biến mất hoặc xuyên.
 - Kiểm grip/release/contact/receiver, trọng tâm, quỹ đạo, va chạm và phản lực ở native fps.
+- Với tương tác actor–actor, xác định rõ điểm chạm hoặc khoảng hở; bàn tay đưa gần mặt/mắt không được vô tình xuyên hay che đặc điểm mặt. Kiểm tra occlusion và khoảng cách ở chuỗi frame liên tiếp.
+- Với tư thế ngồi, pelvis phải được seat đỡ; backrest nằm sau thân; chân chạm sàn/footrest hoặc được staging rõ là đang đung đưa. Không để silhouette thân, ghế và bàn nhập làm một.
+- Khi một hành động đổi trạng thái môi trường (công tắc, đèn, màn hình, thiết bị), phải thấy thao tác và hậu quả tương ứng; kiểm mọi nguồn sáng/thiết bị còn hoạt động và giữ state nhất quán qua cut.
 - Prop không tự di chuyển, bay, dính hoặc đổi trạng thái vô cớ.
 - Pose/depth-order thuyết phục ở wide/close; anticipation → action → follow-through → settle.
 - Camera, framing, ánh sáng, contact shadow, vật liệu, tương phản và safe area rõ; không dùng FX che lỗi.
@@ -40,7 +43,7 @@ Checklist này chỉ chứa tiêu chí tái sử dụng; acceptance criteria ri�
 
 ## Q5 — camera, transitions, polish
 - Camera phục vụ reveal/evidence, có easing và điểm dừng hợp lý.
-- Transition phải hiện hữu trong render; kiểm frame quanh join.
+- Transition phải hiện hữu và có động cơ kể chuyện; kiểm frame quanh join. Không để wipe/crop/letterbox bất ngờ trông như lỗi render.
 - Micro-animation/FX có động cơ; giữ khoảng lặng.
 - So look cùng shot; không biến số đo aggregate thành preset cứng.
 
