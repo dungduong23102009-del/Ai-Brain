@@ -21,6 +21,7 @@ Checklist này chỉ chứa tiêu chí tái sử dụng; acceptance criteria ri�
 - Prop không tự di chuyển, bay, dính hoặc đổi trạng thái vô cớ.
 - Pose/depth-order thuyết phục ở wide/close; anticipation → action → follow-through → settle.
 - Camera, framing, ánh sáng, contact shadow, vật liệu, tương phản và safe area rõ; không dùng FX che lỗi.
+- **2.5D depth integrity:** nhân vật có thể là character card 2D, nhưng set/đạo cụ chính phải là hình học 3D toon thực, không thay bằng tranh nền 2D có bóng giả hoặc các lớp sprite. Chứng minh chiều sâu bằng ít nhất một camera translation/truck/arc có parallax giữa foreground–midground–background, occlusion đúng, perspective và cast/contact shadows. Graphic insert/cutaway phẳng chỉ được dùng có chủ đích và phải chuyển về không gian câu chuyện mạch lạc.
 
 ## Q3 — story và readability
 - Mỗi cảnh thêm thông tin hoặc thay đổi tình huống.
