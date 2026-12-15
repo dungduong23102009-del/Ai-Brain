@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-15 — 2.5D depth-integrity QA
+- Bổ sung ST-034 và tiêu chí QA phân biệt character card 2D với môi trường/đạo cụ 3D toon thực; yêu cầu kiểm parallax, occlusion, perspective và contact shadows. Đây là quy tắc phòng ngừa tổng quát, không phải kết luận nguyên nhân của một episode.
+
 ## 2026-12-15 — Script clarity and comedy QA
 - Strengthen ST-005/ST-033: concrete causal explanation, cold-read before voice, motivated comic interaction and callback. Root cause and production efficacy not yet verified.
 
