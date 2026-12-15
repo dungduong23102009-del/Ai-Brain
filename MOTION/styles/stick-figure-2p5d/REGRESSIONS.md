@@ -8,7 +8,7 @@ Chỉ lưu lỗi có thể tái diễn giữa nhiều video. Không lưu nhật 
 | ST-002 | Diễn xuất cứng/khựng, thiếu trọng lượng | Anticipation, action, follow-through, settle | Native-frame strip và playback | P1 |
 | ST-003 | Camera/framing thiếu chủ đích | Camera theo evidence, giữ headroom/sightline | Kiểm trước/trong/sau move/cut | P1 |
 | ST-004 | Ánh sáng/bóng phẳng | Key/fill, cast/contact shadow, vật liệu rõ | Look A/B cùng shot | P1 |
-| ST-005 | Hook/cơ chế/payoff khó hiểu | Show hành động và nhân quả | Cold-read, mute test | P0 |
+| ST-005 | Hook/cơ chế/payoff khó hiểu; kịch bản giải thích chưa truyền tải được thông tin | Hook từ tình huống thực tế; biểu diễn kết quả trước rồi nối nguyên nhân → cơ chế → kết quả bằng hành động cụ thể; mỗi thuật ngữ mới có giải nghĩa ngay; tránh ẩn dụ thay thế cơ chế | Cold-read trước TTS: người đọc trả lời được hiện tượng, cơ chế và lý do payoff chỉ từ script; fact-to-shot và mute animatic | P0 |
 | ST-006 | Chất lỏng/vật liệu thiếu tính chất | Drag, splash, ripple, opacity, weight hợp lý | Frame test quanh contact | P1 |
 | ST-007 | Biến dạng không liên tục | Duy trì state/mesh/prop và contact | Native-frame continuity | P1 |
 | ST-008 | Thoại/voice lệch script khóa | Lock cue/speaker/text/take | Script-to-export audit | P0 |
@@ -36,6 +36,8 @@ Chỉ lưu lỗi có thể tái diễn giữa nhiều video. Không lưu nhật 
 | ST-030 | Dùng sai engine/trộn renderer | Xác minh engine/version; không fallback | Source/runtime provenance | P0 |
 | ST-031 | Thumbnail lệch identity video | Dùng frame thật làm reference | Side-by-side audit | P1 |
 | ST-032 | Dữ kiện/nhãn thời gian sai | Fact-check, rõ đơn vị/lịch, nguồn | Claim-to-source audit | P0 |
-| ST-033 | Comedy engine/payoff yếu | Setup, escalation, causal turn, payoff | Cold-read, mute animatic | P1 |
+| ST-033 | Comedy engine/payoff yếu | Tương tác có động cơ, setup → escalation → causal turn → callback; mỗi gag phải thay đổi tình huống hoặc minh họa dữ kiện, không lấn giải thích | Cold-read và mute animatic; xác định setup/payoff và kiểm khoảng nghỉ cho reaction, không đánh đồng nhiều SFX với hài hước | P1 |
 
 Các ID là taxonomy phòng ngừa, không phải trạng thái sửa của video. Bằng chứng từng sản phẩm nằm trong QA report riêng tư.
+
+- Phản hồi người dùng 2026-12-15 (phạm vi tái sử dụng): chất lượng kịch bản giải thích chưa nhất quán; tăng trọng tâm ST-005/ST-033. Nguyên nhân gốc chưa được xác định; cần kiểm chứng trên script và animatic thực tế. Không đóng regression chỉ vì đã cập nhật quy tắc.
