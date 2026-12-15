@@ -23,12 +23,12 @@ Chỉ lưu lỗi có thể tái diễn giữa nhiều video. Không lưu nhật 
 | ST-017 | Prop/actor lifetime sai | Quản lý state/visibility/continuity | Theo dõi qua cảnh/cut | P1 |
 | ST-018 | Scale/eyeline sai | Camera và staging theo tỷ lệ | Proof wide/close | P1 |
 | ST-019 | Event SFX/visual lệch sync | Trigger chung event/timeline | Frame/audio sync | P2 |
-| ST-020 | Transition chỉ khai báo | Xác minh transition trong output | Inspect frames quanh join | P1 |
+| ST-020 | Transition chỉ khai báo hoặc gây cảm giác lỗi crop/render | Xác minh transition thực sự hiện hữu, có động cơ và không tạo band/crop bất ngờ | Inspect frames quanh join ở native fps và playback tốc độ thật | P1 |
 | ST-021 | Màu/vật liệu/contrast thiếu kiểm soát | So cùng loại shot | Look A/B cùng framing | P1 |
 | ST-022 | Hình học/đạo cụ sai cơ chế | Kiểm pivot, axle, receiver, scale | Scene + frame test | P1 |
 | ST-023 | QA sai ngôn ngữ/fps/timebase | Alignment đúng ngôn ngữ/native fps | Cue/frame-index audit | P0 |
 | ST-024 | Claim thiếu visual proof | Mỗi claim có evidence | Fact-to-shot audit | P0 |
-| ST-025 | Nhân vật/đạo cụ dính/xuyên/thiếu điểm tựa | Grip/contact/release/occlusion/support rõ | Native-frame + silhouette review | P1 |
+| ST-025 | Nhân vật/đạo cụ hoặc tương tác actor–actor dính/xuyên/thiếu điểm tựa | Grip/contact/release/occlusion/support rõ; xác định khoảng hở khi gesture gần mặt; pelvis-seat-backrest-foot support đúng | Native-frame + silhouette review; kiểm chuỗi frame quanh tiếp xúc và pose ngồi | P1 |
 | ST-026 | Staging/bối cảnh lặp, thiếu mục đích | Mỗi set/shot có vai trò | Shotbook-to-render audit | P1 |
 | ST-027 | Render backend không ổn định | Preflight môi trường thực | Real-scene smoke render | P1 |
 | ST-028 | Provider/voice mapping sai | Manifest provider/model/voice/take | Voice provenance audit | P0 |
@@ -38,6 +38,7 @@ Chỉ lưu lỗi có thể tái diễn giữa nhiều video. Không lưu nhật 
 | ST-032 | Dữ kiện/nhãn thời gian sai | Fact-check, rõ đơn vị/lịch, nguồn | Claim-to-source audit | P0 |
 | ST-033 | Comedy engine/payoff yếu | Tương tác có động cơ, setup → escalation → causal turn → callback; mỗi gag phải thay đổi tình huống hoặc minh họa dữ kiện, không lấn giải thích | Cold-read và mute animatic; xác định setup/payoff và kiểm khoảng nghỉ cho reaction, không đánh đồng nhiều SFX với hài hước | P1 |
 | ST-034 | Thế giới 2.5D bị giản lược thành nền 2D phẳng | Giữ phân vai rõ: character card có thể phẳng 2D, nhưng set và props chủ đạo phải là hình học 3D toon; bố trí foreground/midground/background, occlusion, ánh sáng và bóng có tương tác thực | Render camera truck/arc ngắn; xác minh parallax, perspective, occlusion, cast/contact shadows và sự hòa nhập của nhân vật vào set; graphic insert phẳng phải là ngoại lệ có chủ đích | P1 |
+| ST-035 | Hành động đổi trạng thái không có hậu quả hình/âm nhất quán | Mọi thao tác công tắc, nút bấm hoặc thiết bị phải có action cue, feedback và state change nhìn/nghe được; quản lý tất cả nguồn sáng/thiết bị liên quan qua cut | So sánh trước/sau thao tác; kiểm vị trí công tắc, emission của practical lights, mức chiếu sáng môi trường, âm click và continuity ở các góc máy | P1 |
 
 Các ID là taxonomy phòng ngừa, không phải trạng thái sửa của video. Bằng chứng từng sản phẩm nằm trong QA report riêng tư.
 
