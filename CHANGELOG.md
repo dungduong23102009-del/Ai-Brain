@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-15 — Script clarity and comedy QA
+- Strengthen ST-005/ST-033: concrete causal explanation, cold-read before voice, motivated comic interaction and callback. Root cause and production efficacy not yet verified.
+
 ## 2026-12-14 — Agent model and knowledge-scope redesign
 - Hai producer độc lập A–Z: Codex hoặc Antigravity. ChatGPT Web giữ research, script, prompt, điều phối và review.
 - Một producer owner/video; A/B độc lập chỉ khi được yêu cầu.
