@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-16 — Purposeful staging variety
+- Strengthen ST-026 and QA: map narrative beats to distinct meaningful environments, motivated background action and rendered evidence; no arbitrary location quotas. Production validation remains open.
+
 ## 2026-12-15 — Contact and state-change continuity QA
 - Mở rộng kiểm tra actor–actor contact, tư thế ngồi/điểm tựa, và hậu quả nhìn/nghe của thao tác đổi trạng thái môi trường.
 - Bổ sung ST-035; siết kiểm định transition để tránh crop/wipe gây cảm giác lỗi render.
