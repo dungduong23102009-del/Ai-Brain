@@ -16,7 +16,7 @@ Checklist này chỉ chứa tiêu chí tái sử dụng; acceptance criteria ri�
 
 ## Q2 — hình ảnh, nhân vật, vật lý
 - Character card 2D hòa nhập thế giới low-poly 3D; silhouette, tỷ lệ, costume/phụ kiện nhất quán.
-- Trước full render, xuất lineup neutral + peak expressions ở front/3/4/side/full-body. Đối chiếu canonical spec và ít nhất 3 reference frame thật có timestamp. Kiểm head-to-torso balance, jaw/egg silhouette, eye/mouth scale, brow taper, limb taper, hair/headwear silhouette và rig anchoring. Không dùng wide eyes/O-mouth/teeth làm trạng thái mặc định; không dùng mũ/helmet quá khổ hoặc nổi khỏi đầu. Nếu chưa có reference frames hoặc render proof, style fidelity phải là NOT TESTED, không PASS.
+- Trước full render, xuất lineup neutral + peak expressions ở front/3/4/side/full-body. Đối chiếu canonical spec của đúng kit revision và ít nhất 3 reference frame thật có timestamp khi có. Kiểm head-to-torso balance, jaw/near-egg silhouette, eye/mouth scale, brow taper, limb taper, hair/headwear silhouette và rig anchoring. Neutral/working face không được thường trực wide eyes/O-mouth/teeth; blush phải opt-in. Headwear phải được dựng trong rig và fit theo SHAPES của đầu, không phải overlay tự do. Kiểm Lite/Full identity parity. Nếu chưa có reference frames hoặc render proof, style fidelity phải là NOT TESTED, không PASS.
 - Kiểm rig, khớp, tay/chân, scale, foot plant; không méo, trượt, biến mất hoặc xuyên.
 - Kiểm grip/release/contact/receiver, trọng tâm, quỹ đạo, va chạm và phản lực ở native fps.
 - Với tương tác actor–actor, xác định rõ điểm chạm hoặc khoảng hở; bàn tay đưa gần mặt/mắt không được vô tình xuyên hay che đặc điểm mặt. Kiểm tra occlusion và khoảng cách ở chuỗi frame liên tiếp.
