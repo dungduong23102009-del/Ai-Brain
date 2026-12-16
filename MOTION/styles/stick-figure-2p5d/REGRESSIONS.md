@@ -29,7 +29,7 @@ Chỉ lưu lỗi có thể tái diễn giữa nhiều video. Không lưu nhật 
 | ST-023 | QA sai ngôn ngữ/fps/timebase | Alignment đúng ngôn ngữ/native fps | Cue/frame-index audit | P0 |
 | ST-024 | Claim thiếu visual proof | Mỗi claim có evidence | Fact-to-shot audit | P0 |
 | ST-025 | Nhân vật/đạo cụ hoặc tương tác actor–actor dính/xuyên/thiếu điểm tựa | Grip/contact/release/occlusion/support rõ; xác định khoảng hở khi gesture gần mặt; pelvis-seat-backrest-foot support đúng | Native-frame + silhouette review; kiểm chuỗi frame quanh tiếp xúc và pose ngồi | P1 |
-| ST-026 | Staging/bối cảnh lặp, thiếu mục đích | Mỗi set/shot có vai trò | Shotbook-to-render audit | P1 |
+| ST-026 | Staging/bối cảnh lặp, thiếu mục đích, thiếu diễn xuất và sức sống | Phân beat theo thay đổi địa điểm/trạng thái/nhân vật; mỗi set có chức năng kể chuyện, vật thể bằng chứng, hành động nền có động cơ; không đổi góc máy rồi tính là set mới, không thêm set chỉ để đạt quota | Shotbook-to-render audit: đối chiếu map set–beat–evidence, contact sheet và playback; phát hiện set tái sử dụng vô cớ, shot lặp thông tin và nền tĩnh thiếu phản ứng; mute test phải đọc được tiến trình | P1 |
 | ST-027 | Render backend không ổn định | Preflight môi trường thực | Real-scene smoke render | P1 |
 | ST-028 | Provider/voice mapping sai | Manifest provider/model/voice/take | Voice provenance audit | P0 |
 | ST-029 | Hình/âm thanh lệch sync | Một timeline và cue validation | Sync check encode cuối | P1 |
@@ -43,3 +43,5 @@ Chỉ lưu lỗi có thể tái diễn giữa nhiều video. Không lưu nhật 
 Các ID là taxonomy phòng ngừa, không phải trạng thái sửa của video. Bằng chứng từng sản phẩm nằm trong QA report riêng tư.
 
 - Phản hồi người dùng 2026-12-15 (phạm vi tái sử dụng): chất lượng kịch bản giải thích chưa nhất quán; tăng trọng tâm ST-005/ST-033. Nguyên nhân gốc chưa được xác định; cần kiểm chứng trên script và animatic thực tế. Không đóng regression chỉ vì đã cập nhật quy tắc.
+
+- Phản hồi tái phạm ST-026 (2026-12-16, user-reported, khái quát): bối cảnh và staging lặp lại qua nhiều sản phẩm; yêu cầu đa dạng không gian theo diễn biến và tăng sức sống. Nguyên nhân gốc chưa xác định; kiểm thử production còn OPEN.
