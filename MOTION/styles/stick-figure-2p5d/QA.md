@@ -27,7 +27,7 @@ Checklist này chỉ chứa tiêu chí tái sử dụng; acceptance criteria ri�
 - **2.5D depth integrity:** nhân vật có thể là character card 2D, nhưng set/đạo cụ chính phải là hình học 3D toon thực, không thay bằng tranh nền 2D có bóng giả hoặc các lớp sprite. Chứng minh chiều sâu bằng ít nhất một camera translation/truck/arc có parallax giữa foreground–midground–background, occlusion đúng, perspective và cast/contact shadows. Graphic insert/cutaway phẳng chỉ được dùng có chủ đích và phải chuyển về không gian câu chuyện mạch lạc.
 
 ## Q3 — story và readability
-- Mỗi cảnh thêm thông tin hoặc thay đổi tình huống.
+- Mỗi cảnh thêm thông tin hoặc thay đổi tình huống. Lập map set–beat–evidence; thay đổi không gian theo diễn biến khi phù hợp, kiểm hành động nền có động cơ, không tính góc máy mới là set mới. Đối chiếu contact sheet và playback để phát hiện staging lặp hoặc nền tĩnh vô cớ; không áp quota set cứng.
 - Cơ chế chính đọc được bằng hình; cold-read/mute test thể hiện nhân quả.
 - Video hài có comic engine, setup → escalation → payoff; kết thúc trả lời hook.
 - Kiểm eyeline, sightline, hướng prop/màn hình và động cơ hành động.
