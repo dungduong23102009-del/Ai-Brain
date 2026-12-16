@@ -2,6 +2,7 @@
 
 ## 2026-12-16 — Character identity and silhouette QA
 - Bổ sung guardrails cho silhouette, head-to-torso balance, face grammar, headwear anchoring và lineup proof; tăng cường ST-001. Nguyên nhân của từng sản phẩm vẫn cần source-project evidence; style fidelity không được PASS chỉ bằng unit tests.
+- Làm rõ canonical spec phải versioned và đồng bộ `SK/SHAPES/LOOKS/EXPR`; biểu cảm neutral phải tiết chế, blush opt-in, headwear gắn rig; không mô tả ratio nội bộ như số đo kênh nếu thiếu frame/timecode và báo cáo tái lập.
 
 ## 2026-12-16 — Purposeful staging variety
 - Strengthen ST-026 and QA: map narrative beats to distinct meaningful environments, motivated background action and rendered evidence; no arbitrary location quotas. Production validation remains open.
