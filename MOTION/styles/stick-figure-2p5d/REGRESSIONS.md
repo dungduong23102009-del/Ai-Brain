@@ -4,7 +4,10 @@ Chỉ lưu lỗi có thể tái diễn giữa nhiều video. Không lưu nhật 
 
 | ID | Nhóm lỗi | Phòng ngừa | Test | Severity |
 |---|---|---|---|---|
-| ST-001 | Nhận diện nhân vật không ổn định | Khóa silhouette, tỷ lệ, costume, phụ kiện | Turnaround/lineup cùng scale | P1 |
+| ST-001 | Nhận diện nhân vật không ổn định hoặc lệch ngôn ngữ tạo hình | Một canonical spec thống nhất giữa profile/shape guide/code; khóa silhouette, head-to-torso balance, jaw, eye/mouth grammar, line weight, limb taper, hair và headwear; không chỉ đổi màu để phân biệt; biểu cảm wide/teeth chỉ dùng ở peak; headwear phải bám anchor của rig | Render lineup neutral + peak ở front/3/4/side/full-body; kiểm tỷ lệ, silhouette, mắt/miệng, kích thước/góc mũ, điểm nối rig; so với ít nhất 3 reference frame thật có timestamp; kiểm frame production. Thiếu reference/render thật = NOT TESTED | P1 |
+
+- User feedback 2026-12-16: character appearance has repeatedly drifted from the intended 2.5D reference style. Current evidence identifies conflicting shape specifications and missing production validation as contributing risks; whether a particular producer bypassed the canonical rig remains unverified. Keep root cause OPEN until source-project inspection and lineup regression test.
+
 | ST-002 | Diễn xuất cứng/khựng, thiếu trọng lượng | Anticipation, action, follow-through, settle | Native-frame strip và playback | P1 |
 | ST-003 | Camera/framing thiếu chủ đích | Camera theo evidence, giữ headroom/sightline | Kiểm trước/trong/sau move/cut | P1 |
 | ST-004 | Ánh sáng/bóng phẳng | Key/fill, cast/contact shadow, vật liệu rõ | Look A/B cùng shot | P1 |
